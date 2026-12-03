@@ -547,7 +547,7 @@ def structured_data(lang):
         'logo': {'@type': 'ImageObject', 'url': SITE_URL + '/assets/img/apple-touch-icon.png', 'width': 180, 'height': 180},
         'image': SITE_URL + '/assets/img/og-image.jpg',
         'description': SEO['index.html'][3 if en else 2],
-        'slogan': 'A secure and bright future.' if en else 'Un avenir sûr et éclairé.',
+        'slogan': 'Secure and insightful solutions.' if en else 'Des solutions sûres et éclairées.',
         'foundingLocation': {'@type': 'Place', 'name': 'Libreville, Gabon'},
         'address': {'@type': 'PostalAddress', 'addressLocality': 'Libreville', 'addressCountry': 'GA'},
         'areaServed': [{'@type': 'Country', 'name': 'Gabon'},
@@ -742,7 +742,7 @@ def footer(home, brand_href=None):
             '<div class="footer-links"><p class="footer-title">%s</p>%s</div>'
             '<div class="footer-links"><p class="footer-title">Contact</p>%s</div></div>'
             '<div class="footer-bottom"><span>%s</span>%s</div></div></footer>'
-            % (edge_svg(12, 'up', phase=18), brand(brand_href or h or '#accueil'), T('Un avenir sûr et éclairé.', 'A secure and bright future.'),
+            % (edge_svg(12, 'up', phase=18), brand(brand_href or h or '#accueil'), T('Des solutions sûres et éclairées.', 'Secure and insightful solutions.'),
                T('Groupe technologique et financier né au Gabon.', 'Technology and financial group born in Gabon.'),
                bi_attr('aria-label', 'Liens du pied de page', 'Footer links'), nav, T('Espace membre', 'Member area'), members, contact,
                T('© 2026 KAME GROUP. Tous droits réservés.', '© 2026 KAME GROUP. All rights reserved.'),
@@ -1002,7 +1002,7 @@ def index_page():
 ''' % dict(
         kicker=T('KAME GROUP, la fintech gabonaise qui rend les entreprises fiables et finançables',
                  'KAME GROUP, the Gabonese fintech making businesses trustworthy and fundable'),
-        h1=T('Un avenir sûr et éclairé.', 'A secure and bright future.'),
+        h1=T('Des solutions sûres et éclairées.', 'Secure and insightful solutions.'),
         lead=T('Basée à Libreville, KAME GROUP conçoit ses propres solutions et accompagne les entreprises, les institutions, les commerçants et les investisseurs dans leur transformation, leur sécurisation et leur développement au Gabon.',
                'Based in Libreville, KAME GROUP designs its own solutions and supports businesses, institutions, merchants and investors in their transformation, security and growth in Gabon.'),
         cta1=T('Devenir membre', 'Become a member'), cta2=T('Découvrir nos outils', 'Explore our tools'),
@@ -1050,7 +1050,7 @@ def index_page():
                     'A question, a project or a partnership idea? Write to us and our team will get back to you.'),
         contact_lines=contact_lines(), contact_form=contact_form,
     )
-    page('index.html', 'KAME GROUP | Un avenir sûr et éclairé', 'KAME GROUP | A secure and bright future',
+    page('index.html', 'KAME GROUP | Des solutions sûres et éclairées', 'KAME GROUP | Secure and insightful solutions',
          'KAME GROUP, groupe technologique et financier né au Gabon : outils d\'identité numérique, de conformité, de cybersécurité, de blockchain, de données et d\'analyse de solvabilité.',
          main, home='')
 
@@ -1458,7 +1458,7 @@ def build_app_pages():
             '<section class="section"><div class="container center-block"><p class="lead">%s</p></div></section>'
             % (T('Merci !', 'Thank you!'), T('Votre demande a bien été envoyée. Notre équipe vous répondra rapidement.', 'Your request has been sent. Our team will get back to you soon.'),
                T("Retour à l'accueil", 'Back to home'), profile_visual('check', 'check'), edge_svg(20, 'down'),
-               T('Un avenir sûr et éclairé.', 'A secure and bright future.')))
+               T('Des solutions sûres et éclairées.', 'Secure and insightful solutions.')))
     page('merci.html', 'Merci | KAME GROUP', 'Thank you | KAME GROUP', 'Merci pour votre demande.', main, noindex=True)
 
     # 404
