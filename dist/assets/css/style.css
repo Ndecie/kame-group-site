@@ -1941,3 +1941,14 @@ body:has(#accueil.hero) .site-header .nav-drop > summary { color: var(--petrol);
 .main-nav .nav-drop > summary { color: inherit; }
 body:has(#accueil.hero) .main-nav .nav-drop > summary { color: var(--petrol); }
 .site-header .btn-outline-light { white-space: nowrap; }
+
+/* ---- Contexte / Problématique / Solution ---- */
+.narr-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 22px; margin-top: 8px; }
+.narr-card { background: #FFFFFF; border: 1px solid #E3EEEE; border-radius: 16px; padding: 26px; box-shadow: 0 10px 26px rgba(20,91,99,.07); position: relative; }
+.narr-card:nth-child(3) { background: linear-gradient(160deg, #0F4C53 0%, #159E96 100%); color: #fff; border-color: transparent; }
+.narr-card:nth-child(3) h3, .narr-card:nth-child(3) p { color: #fff; }
+.narr-card:nth-child(2) { border-top: 3px solid var(--honey); }
+.narr-num { display: inline-block; font-weight: 700; font-size: 13px; letter-spacing: .12em; color: #8A5A00; margin-bottom: 10px; }
+.narr-card:nth-child(3) .narr-num { color: #FFD98A; }
+.narr-card h3 { margin: 0 0 8px; color: var(--petrol); }
+.narr-card p { margin: 0; color: #33494C; line-height: 1.6; }

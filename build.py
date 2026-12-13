@@ -695,7 +695,7 @@ def member_header():
 def drawer(home, brand_href=None):
     h = home
     links = [
-        ('%s#accueil' % h, 'Accueil', 'Home', ''), ('%s#apropos' % h, 'À propos', 'About', ''),
+        ('%s#accueil' % h, 'Accueil', 'Home', ''),
         ('%s#outils' % h, 'Nos outils et services', 'Tools &amp; services', ''), ('%s#paiements' % h, 'Paiements', 'Payments', ''),
         ('%s#valeurs' % h, 'Nos valeurs', 'Our values', ''), ('%s#talent' % h, 'Talent', 'Talent', ''),
         ('formations.html', 'Formations', 'Training', 'sub'), ('%s#rejoindre' % h, 'Devenir membre', 'Become a member', ''),
@@ -737,7 +737,7 @@ def contact_lines(cls='info-line'):
 def footer(home, brand_href=None):
     h = home
     nav = ''.join('<a href="%s">%s</a>' % (u, T(fr, en)) for u, fr, en in [
-        ('%s#apropos' % h, 'À propos', 'About'), ('%s#outils' % h, 'Nos outils et services', 'Tools &amp; services'),
+        ('%s#outils' % h, 'Nos outils et services', 'Tools &amp; services'),
         ('%s#paiements' % h, 'Paiements', 'Payments'), ('%s#talent' % h, 'Talent', 'Talent'), ('formations.html', 'Formations', 'Training')])
     members = ''.join('<a href="%s">%s</a>' % (p['page'], T(*p['name'])) for p in PROFILES) + '<a href="connexion.html" data-guest>%s</a><a href="espace-membre.html" data-member>%s</a>' % (T('Se connecter', 'Log in'), T('Mon espace', 'My space'))
     contact = ''.join('<span>%s</span>' % CITY if True else '' for _ in [0])
@@ -905,6 +905,21 @@ def index_page():
     ]
     aud_values = ''.join('<div class="value"><span class="value-hex" style="--i:%d" aria-hidden="true"></span><div><h3>%s</h3><p>%s</p></div></div>'
                          % (i, T(*n), T(*d)) for i, (n, d) in enumerate(AUDIENCES))
+    NARR = [
+        ('01', ('Contexte', 'Context'),
+         ("Une grande partie de l'économie gabonaise fonctionne hors des circuits formels. Les entreprises y créent l'emploi, mais restent difficiles à évaluer de l'extérieur.",
+          'A large part of the Gabonese economy works outside formal channels. Businesses there create jobs, yet they are hard to assess from the outside.')),
+        ('02', ('Problématique', 'Problem'),
+         ("Les investisseurs ne savent pas à qui faire confiance, les banques hésitent à financer, et les agriculteurs et petits commerçants restent mal accompagnés.",
+          'Investors do not know whom to trust, banks hesitate to finance, and farmers and small merchants are poorly supported.')),
+        ('03', ('Solution', 'Solution'),
+         ("KAME GROUP relie investisseurs, entreprises et partenaires grâce à des outils de données et d'identité, et à des experts. L'argent ne transite jamais par KAME.",
+          'KAME GROUP connects investors, businesses and partners through data and identity tools, and through experts. Money never passes through KAME.')),
+    ]
+    narrative = ('<section class="section" id="contexte"><div class="container">%s<div class="narr-grid">%s</div></div></section>' % (
+        section_head(('Pourquoi KAME GROUP', 'Why KAME GROUP')),
+        ''.join('<article class="narr-card" data-reveal data-delay="%d"><span class="narr-num">%s</span><h3>%s</h3><p>%s</p></article>'
+                % (i % 4, n, T(*t), T(*d)) for i, (n, t, d) in enumerate(NARR))))
     aud_head = section_head(('Une solution pour chacun', 'One solution for everyone'),
                             ('Que vous investissiez, que vous dirigiez une entreprise ou que vous soyez partenaire, KAME GROUP a une place pour vous.',
                              'Whether you invest, run a business or partner with us, KAME GROUP has a place for you.'))
@@ -935,6 +950,7 @@ def index_page():
   %(edge)s
 </section>
 
+%(narrative)s
 <section class="section" id="apropos">
   <div class="container">
     %(aud_head)s
@@ -1033,6 +1049,7 @@ def index_page():
         lead=T('KAME GROUP aide chaque entreprise, au Gabon comme ailleurs, à grandir avec des outils fiables, des experts et des documents à jour. Et il ouvre aux investisseurs de tous pays un cadre clair pour investir dans les entreprises qui en ont besoin.',
                'KAME GROUP helps every business, in Gabon and beyond, grow with reliable tools, experts and up-to-date documents. It also gives investors from any country a clear framework to invest in the businesses that need them.'),
         aud_head=aud_head, aud_values=aud_values,
+        narrative=narrative,
         cta1=T('Devenir membre', 'Become a member'), cta2=T('Demander une démonstration', 'Request a demo'),
         hive=('<img class="hero-pic" src="assets/img/hero-tableau.jpg" width="1672" height="941" decoding="async" '
               + bi_attr('alt', 'Tableau de bord KAME GROUP sur un ordinateur portable, avec les indicateurs d\'un portefeuille', 'KAME GROUP dashboard on a laptop, showing portfolio indicators') + '>'),
