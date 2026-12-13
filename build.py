@@ -875,6 +875,29 @@ def index_page():
 
     values = ''.join('<div class="value"><span class="value-hex" style="--i:%d" aria-hidden="true"></span><div><h3>%s</h3><p>%s</p></div></div>'
                      % (i, T(*n), T(*d)) for i, (n, d) in enumerate(VALUES))
+    # Publics accueillis : chacun doit se reconnaître dès l'arrivée sur la page
+    AUDIENCES = [
+        (('Investisseurs', 'Investors'),
+         ('Trouvez des entreprises évaluées avec nos outils et investissez en connaissance de cause.',
+          'Find businesses assessed with our tools and invest with full knowledge.')),
+        (('Entreprises', 'Businesses'),
+         ('Finances, budget, organisation, documents et conformité : grandissez avec des experts à vos côtés.',
+          'Finance, budget, organisation, documents and compliance: grow with experts by your side.')),
+        (('Commerçants et particuliers', 'Merchants and individuals'),
+         ('Un espace simple pour votre identité numérique et vos démarches du quotidien.',
+          'A simple space for your digital identity and everyday procedures.')),
+        (('Agriculteurs', 'Farmers'),
+         ('KAME Agro pour suivre votre activité et accéder à nos services, même sans être à l\'aise avec la technologie.',
+          'KAME Agro to track your activity and access our services, even if you are not comfortable with technology.')),
+        (('Partenaires et experts', 'Partners and experts'),
+         ('Banques, fintechs, experts et institutions : connectez-vous à notre réseau d\'entreprises membres.',
+          'Banks, fintechs, experts and institutions: connect with our network of member businesses.')),
+    ]
+    aud_values = ''.join('<div class="value"><span class="value-hex" style="--i:%d" aria-hidden="true"></span><div><h3>%s</h3><p>%s</p></div></div>'
+                         % (i, T(*n), T(*d)) for i, (n, d) in enumerate(AUDIENCES))
+    aud_head = section_head(('Une solution pour chacun', 'One solution for everyone'),
+                            ('Que vous investissiez, que vous dirigiez une entreprise ou que vous soyez partenaire, KAME GROUP a une place pour vous.',
+                             'Whether you invest, run a business or partner with us, KAME GROUP has a place for you.'))
     slot_svg = '<svg viewBox="0 0 122 106" aria-hidden="true"><polygon points="%s" fill="rgba(255,255,255,.06)" stroke="#9FE1DA" stroke-width="1.6" stroke-dasharray="5 4"/></svg>' % hex_points(61, 53, 58)
     slots = ''.join('<div class="pay-slot">%s<span>%s</span></div>' % (slot_svg, T('Partenaire PayTech à venir', 'PayTech partner coming soon')) for _ in range(3))
 
@@ -902,17 +925,10 @@ def index_page():
   %(edge)s
 </section>
 
-<section class="about" id="apropos">
+<section class="section" id="apropos">
   <div class="container">
-    <div class="about-card hc" data-hc="22" data-reveal>%(hc)s<div class="hc-content">
-      <div class="about-head"><h2 class="title h2">%(about_t)s</h2><span class="bar" aria-hidden="true"></span></div>
-      <div class="about-body">
-        <p>%(about_1)s</p>
-        <p class="mission">%(about_2)s</p>
-        <p>%(about_3)s</p>
-        <p class="small">%(about_4)s</p>
-      </div>
-    </div></div>
+    %(aud_head)s
+    <div class="values-grid" data-reveal>%(aud_values)s</div>
   </div>
 </section>
 
@@ -1002,22 +1018,15 @@ def index_page():
 ''' % dict(
         kicker=T('KAME GROUP, la fintech gabonaise qui rend les entreprises fiables et finançables',
                  'KAME GROUP, the Gabonese fintech making businesses trustworthy and fundable'),
-        h1=T('Des solutions sûres et éclairées.', 'Secure and insightful solutions.'),
-        lead=T('Basée à Libreville, KAME GROUP conçoit ses propres solutions et accompagne les entreprises, les institutions, les commerçants et les investisseurs dans leur transformation, leur sécurisation et leur développement au Gabon.',
-               'Based in Libreville, KAME GROUP designs its own solutions and supports businesses, institutions, merchants and investors in their transformation, security and growth in Gabon.'),
+        h1=T('Relier la confiance entre investisseurs et entreprises.', 'Connecting trust between investors and businesses.'),
+        lead=T('KAME GROUP aide chaque entreprise, au Gabon comme ailleurs, à grandir avec des outils fiables, des experts et des documents à jour. Et il ouvre aux investisseurs de tous pays un cadre clair pour investir dans les entreprises qui en ont besoin.',
+               'KAME GROUP helps every business, in Gabon and beyond, grow with reliable tools, experts and up-to-date documents. It also gives investors from any country a clear framework to invest in the businesses that need them.'),
+        aud_head=aud_head, aud_values=aud_values,
         cta1=T('Devenir membre', 'Become a member'), cta2=T('Découvrir nos outils', 'Explore our tools'),
         hive=hive_scene(), edge=edge_svg(26, 'down'), hc=hc_shape(),
-        about_t=T('Qui sommes-nous', 'About us'),
-        about_1=T('KAME GROUP est un groupe technologique et financier né au Gabon et basé à Libreville. Nous concevons nos propres produits et développons des solutions adaptées aux besoins des entreprises, des institutions et des populations.',
-                  'KAME GROUP is a technology and financial group born in Gabon and based in Libreville. We design our own products and develop solutions tailored to the needs of businesses, institutions and communities.'),
-        about_2=T('Notre mission : concevoir et déployer des solutions technologiques et financières adaptées aux réalités du Gabon, pour développer, sécuriser et créer de nouvelles opportunités.',
-                  "Our mission: to design and deploy technology and financial solutions suited to Gabon's realities, to grow, secure and create new opportunities."),
-        about_3=T("Notre ambition : devenir une référence au Gabon, puis dans toute l'Afrique centrale.",
-                  'Our ambition: to become a benchmark in Gabon, then across Central Africa.'),
-        about_4=T('Nous sommes ravis de travailler avec des partenaires qui partagent cette ambition.', 'We are glad to work with partners who share this ambition.'),
         tools_head=section_head(('Nos outils et services', 'Our tools &amp; services'),
-                                ('Des outils pour identifier, vérifier, sécuriser et faire grandir les activités de nos membres.',
-                                 "Tools to identify, verify, secure and grow our members' activities.")),
+                                ('Des outils pour identifier, vérifier, sécuriser et faire grandir les activités de nos membres. Certains sont encore en construction : chaque lancement sera annoncé.',
+                                 "Tools to identify, verify, secure and grow our members' activities. Some are still under construction: each launch will be announced.")),
         n=len(TOOLS), ic_grid=icon('grid', 18, 2), ic_single=icon('single', 18, 2),
         view_all=T('Tout voir', 'View all'), one_by_one=T('Un par un', 'One by one'),
         car_label=bi_attr('aria-label', 'Nos outils et services', 'Our tools and services'),
@@ -1051,7 +1060,7 @@ def index_page():
         contact_lines=contact_lines(), contact_form=contact_form,
     )
     page('index.html', 'KAME GROUP | Des solutions sûres et éclairées', 'KAME GROUP | Secure and insightful solutions',
-         'KAME GROUP, groupe technologique et financier né au Gabon : outils d\'identité numérique, de conformité, de cybersécurité, de blockchain, de données et d\'analyse de solvabilité.',
+         'KAME GROUP relie investisseurs et entreprises au Gabon et ailleurs. Outils de données, d\'identité numérique, de conformité et d\'analyse de solvabilité pour investir et grandir en confiance.',
          main, home='')
 
 
