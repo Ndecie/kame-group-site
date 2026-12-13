@@ -638,15 +638,22 @@ def lang_switch():
 
 def header(home, brand_href=None):
     h = home
+    tools = [('KAME ID', 'KAME ID'), ('KAME Check', 'KAME Check'), ('KAME Data', 'KAME Data'), ('KAME Score', 'KAME Score'),
+             ('KAME Registre', 'KAME Registre'), ('KAME Agro', 'KAME Agro')]
+    tools_links = ''.join('<a href="%s#outils">%s</a>' % (h, t[0]) for t in tools)
+    drop = ('<details class="nav-drop"><summary>%s %s</summary><div class="nav-panel">%s<a class="nav-all" href="%s#outils">%s</a></div></details>'
+            % (T('Outils &amp; services', 'Tools &amp; services'), '<span class="chev" aria-hidden="true">&#9662;</span>', tools_links, h,
+               T('Voir tous nos outils', 'See all our tools')))
     return ('<header class="site-header"><div class="container header-inner">%s<div class="header-spacer"></div>%s'
             '<nav class="main-nav" %s>'
-            '<a href="%s#accueil">%s</a><a href="%s#apropos">%s</a><a href="%s#outils">%s</a><a href="%s#paiements">%s</a><a href="%s#valeurs">%s</a><a href="%s#talent">%s</a><a href="%s#contact">%s</a></nav>'
+            '<a href="%s#accueil">%s</a><a href="%s#apropos">%s</a>%s<a href="%s#paiements">%s</a>'
+            '<a href="%s#valeurs">%s</a><a href="%s#talent">%s</a><a href="%s#contact">%s</a></nav>'
             '<div class="header-actions"><a class="link-login" href="connexion.html" data-guest>%s</a>'
             '<a class="link-login" href="espace-membre.html" data-member>%s</a>'
             '<a class="btn btn-outline-light btn-sm" href="%s#rejoindre" data-guest>%s</a>'
             '<button class="menu-toggle" type="button" aria-controls="drawer" aria-expanded="false" %s>%s</button></div></div>%s</header>'
             % (brand(brand_href or h or '#accueil'), lang_switch(), bi_attr('aria-label', 'Navigation principale', 'Main navigation'),
-               h, T('Accueil', 'Home'), h, T('À propos', 'About'), h, T('Outils &amp; services', 'Tools &amp; services'), h, T('Paiements', 'Payments'),
+               h, T('Accueil', 'Home'), h, T('À propos', 'About'), drop, h, T('Paiements', 'Payments'),
                h, T('Nos valeurs', 'Our values'), h, T('Talent', 'Talent'), h, T('Contact', 'Contact'),
                T('Se connecter', 'Log in'), T('Mon espace', 'My space'), h, T('Devenir membre', 'Become a member'),
                bi_attr('aria-label', 'Ouvrir le menu', 'Open the menu'), icon('menu', 24, 2), header_edge()))
@@ -1006,6 +1013,7 @@ def index_page():
   </div>
 </section>
 
+%(band)s
 <section class="section" id="contact">
   <div class="container contact-grid">
     <div class="contact-info" data-reveal>
@@ -1062,6 +1070,11 @@ def index_page():
         contact_t=T('Parlons de votre projet', "Let's talk about your project"),
         contact_p=T('Une question, un projet ou une idée de partenariat ? Écrivez-nous, notre équipe vous répondra.',
                     'A question, a project or a partnership idea? Write to us and our team will get back to you.'),
+        band=('<section class="cta-band"><div class="container cta-inner"><div>'
+              '<h2 class="title h2">' + T('Prêt à grandir avec KAME GROUP ?', 'Ready to grow with KAME GROUP?') + '</h2>'
+              '<p>' + T('Rejoignez la communauté, ou demandez une démonstration pour votre entreprise.', 'Join the community, or request a demo for your business.') + '</p>'
+              '</div><div class="cta-actions"><a class="btn btn-light" href="#rejoindre" data-guest>' + T('Devenir membre', 'Become a member') + '</a>'
+              '<a class="btn btn-honey" href="entreprise.html#demande">' + T('Demander une démonstration', 'Request a demo') + '</a></div></div></section>'),
         contact_lines=contact_lines(), contact_form=contact_form,
     )
     page('index.html', 'KAME GROUP | Des solutions sûres et éclairées', 'KAME GROUP | Secure and insightful solutions',

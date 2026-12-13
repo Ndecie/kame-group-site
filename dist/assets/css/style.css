@@ -1906,3 +1906,25 @@ body:has(#accueil.hero) .site-header { height: var(--header-h); }
 #apropos .value:nth-child(-n+2) .value-hex { background: var(--honey); }
 #apropos .value:nth-child(-n+2) h3 { color: #8A5A00; }
 #apropos .value:nth-child(-n+2) { background: #FFFBF2; border-left: 3px solid var(--honey); padding-left: 14px; border-radius: 4px; }
+
+/* ---- Menus déroulants (en-tête) et bande de fin de page dégradée ---- */
+.nav-drop { position: relative; }
+.nav-drop > summary { list-style: none; cursor: pointer; }
+.nav-drop > summary::-webkit-details-marker { display: none; }
+.nav-drop > summary .chev { font-size: 12px; margin-left: 2px; }
+.nav-panel { position: absolute; top: calc(100% + 10px); left: -12px; min-width: 240px; background: #fff; border: 1px solid #E3EEEE; border-radius: 12px; box-shadow: 0 18px 40px rgba(20,91,99,.16); padding: 8px; z-index: 70; display: none; }
+.nav-drop[open] > .nav-panel { display: block; }
+.nav-drop:hover > .nav-panel, .nav-drop:focus-within > .nav-panel { display: block; }
+.nav-panel a { display: block; padding: 9px 12px; border-radius: 8px; color: var(--petrol); font-weight: 600; font-size: 15px; white-space: nowrap; }
+.nav-panel a:hover { background: #EFF9F8; color: var(--turq-dark); }
+.nav-panel .nav-all { margin-top: 4px; border-top: 1px solid #E3EEEE; border-radius: 0 0 8px 8px; color: #8A5A00; }
+body:has(#accueil.hero) .site-header .nav-drop > summary { color: var(--petrol); }
+.btn-honey { background: var(--honey); color: #1F1400; border-color: var(--honey); }
+.btn-honey:hover { background: #D6921F; color: #1F1400; }
+.cta-band { background: linear-gradient(115deg, #0F4C53 0%, #145B63 45%, #159E96 100%); color: #fff; padding: 64px 0; }
+.cta-inner { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 24px 40px; }
+.cta-band .title { color: #fff; }
+.cta-band p { color: rgba(255,255,255,.9); font-size: 18px; margin-top: 8px; }
+.cta-actions { display: flex; flex-wrap: wrap; gap: 14px; }
+.main-nav .nav-drop > summary { display: inline-flex; align-items: center; gap: 4px; white-space: nowrap; font-family: var(--font-text); font-weight: 700; font-size: 15px; line-height: 1.2; color: var(--petrol); padding: 8px 2px; }
+.main-nav .nav-drop > summary .chev { font-size: 11px; line-height: 1; }
