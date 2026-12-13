@@ -640,20 +640,20 @@ def header(home, brand_href=None):
     h = home
     tools = [('KAME ID', 'KAME ID'), ('KAME Check', 'KAME Check'), ('KAME Data', 'KAME Data'), ('KAME Score', 'KAME Score'),
              ('KAME Registre', 'KAME Registre'), ('KAME Agro', 'KAME Agro')]
-    tools_links = ''.join('<a href="%s#outils">%s</a>' % (h, t[0]) for t in tools)
-    drop = ('<details class="nav-drop"><summary>%s %s</summary><div class="nav-panel">%s<a class="nav-all" href="%s#outils">%s</a></div></details>'
-            % (T('Outils &amp; services', 'Tools &amp; services'), '<span class="chev" aria-hidden="true">&#9662;</span>', tools_links, h,
-               T('Voir tous nos outils', 'See all our tools')))
+    drop = ('<details class="nav-drop"><summary>%s %s</summary><div class="nav-panel">'
+            '<a href="outils.html">%s</a><a href="services.html">%s</a><a href="experts.html">%s</a></div></details>'
+            % (T('Outils &amp; services', 'Tools &amp; services'), '<span class="chev" aria-hidden="true">&#9662;</span>',
+               T('Outils KAME', 'KAME tools'), T('Services', 'Services'), T('Nos experts', 'Our experts')))
     return ('<header class="site-header"><div class="container header-inner">%s<div class="header-spacer"></div>%s'
             '<nav class="main-nav" %s>'
-            '<a href="%s#accueil">%s</a><a href="%s#apropos">%s</a>%s<a href="%s#paiements">%s</a>'
+            '<a href="%s#accueil">%s</a>%s'
             '<a href="%s#valeurs">%s</a><a href="%s#talent">%s</a><a href="%s#contact">%s</a></nav>'
             '<div class="header-actions"><a class="link-login" href="connexion.html" data-guest>%s</a>'
             '<a class="link-login" href="espace-membre.html" data-member>%s</a>'
             '<a class="btn btn-outline-light btn-sm" href="%s#rejoindre" data-guest>%s</a>'
             '<button class="menu-toggle" type="button" aria-controls="drawer" aria-expanded="false" %s>%s</button></div></div>%s</header>'
             % (brand(brand_href or h or '#accueil'), lang_switch(), bi_attr('aria-label', 'Navigation principale', 'Main navigation'),
-               h, T('Accueil', 'Home'), h, T('À propos', 'About'), drop, h, T('Paiements', 'Payments'),
+               h, T('Accueil', 'Home'), drop, 
                h, T('Nos valeurs', 'Our values'), h, T('Talent', 'Talent'), h, T('Contact', 'Contact'),
                T('Se connecter', 'Log in'), T('Mon espace', 'My space'), h, T('Devenir membre', 'Become a member'),
                bi_attr('aria-label', 'Ouvrir le menu', 'Open the menu'), icon('menu', 24, 2), header_edge()))
@@ -1476,6 +1476,110 @@ def build_other_pages():
     page('formations.html', 'Formations | KAME GROUP', 'Training | KAME GROUP', 'Formations KAME GROUP pour les équipes des entreprises membres (projet à venir).', main)
 
 
+def svc_cards(items):
+    return '<div class="svc-grid">%s</div>' % ''.join(
+        '<article class="svc-card" id="%s" data-reveal data-delay="%d"><span class="svc-icon">%s</span><h3>%s</h3><p>%s</p>%s</article>'
+        % (anchor, i % 4, icon(k, 26), T(*t), T(*d), ('<a class="svc-link" href="%s">%s</a>' % (link, T(*lk)) if link else ''))
+        for i, (anchor, k, t, d, link, lk) in enumerate(items))
+
+
+def cta_strip(title, lead, href, label):
+    return ('<section class="cta-band"><div class="container cta-inner"><div><h2 class="title h2">%s</h2><p>%s</p></div>'
+            '<div class="cta-actions"><a class="btn btn-honey" href="%s">%s</a></div></div></section>' % (T(*title), T(*lead), href, T(*label)))
+
+
+def build_service_pages():
+    # 1. Outils KAME : les outils, sur une seule page (ID, Check, Data, Score, Registre, Agro)
+    tools = [
+        ('kame-id', 'id', ('KAME ID', 'KAME ID'), ('Identité numérique sécurisée pour les personnes et les entreprises.', 'Secure digital identity for people and businesses.'), None, None),
+        ('kame-check', 'check', ('KAME Check', 'KAME Check'), ('Vérification des informations et conformité réglementaire.', 'Verification of information and regulatory compliance.'), None, None),
+        ('kame-data', 'data', ('KAME Data', 'KAME Data'), ('Analyse et exploitation des données de vos activités.', 'Analysis and use of your business data.'), None, None),
+        ('kame-score', 'score', ('KAME Score', 'KAME Score'), ('Analyse de fiabilité des entreprises, pour investir et prêter en confiance.', 'Reliability analysis of businesses, to invest and lend with confidence.'), None, None),
+        ('kame-registre', 'registre', ('KAME Registre', 'KAME Registre'), ('Registre des entreprises et des acteurs de l\'écosystème. En construction.', 'Register of businesses and ecosystem players. Under construction.'), None, None),
+        ('kame-agro', 'agro', ('KAME Agro', 'KAME Agro'), ('Solutions pour une agriculture connectée, qui relie les agriculteurs aux services dont ils ont besoin.', 'Solutions for connected agriculture, linking farmers to the services they need.'), None, None),
+    ]
+    hero = page_hero(T('Outils KAME', 'KAME tools'), T('Outils & services', 'Tools & services'),
+                     T('Les outils KAME', 'The KAME tools'),
+                     T('Des outils pour identifier, vérifier, analyser et faire grandir les activités de nos membres. Certains sont encore en construction : chaque lancement sera annoncé.',
+                       'Tools to identify, verify, analyse and grow our members\' activities. Some are still under construction: each launch will be announced.'),
+                     '<a class="btn btn-primary" href="entreprise.html#demande">%s</a>' % T('Demander une démonstration', 'Request a demo'),
+                     profile_visual('grid', 'grid', '', False))
+    main = (hero + '<section class="section"><div class="container">%s%s</div></section>' % (
+        section_head(('Nos outils', 'Our tools')),
+        svc_cards([(a, k, t, d, None, None) for a, k, t, d, _, _ in tools])) +
+        cta_strip(('Quel outil vous convient ?', 'Which tool suits you?'),
+                  ('Dites-nous votre activité : nous vous indiquerons les outils utiles.', 'Tell us about your activity: we will tell you which tools are useful.'),
+                  'experts.html#demande', ('Parler à un expert', 'Talk to an expert'))
+    )
+    page('outils.html', 'Outils KAME | KAME GROUP', 'KAME tools | KAME GROUP',
+         'Les outils KAME : identité numérique, vérification, analyse de données, score de fiabilité, registre et agriculture connectée.', main)
+
+    # 2. Services : UX/UI, développement logiciel, intelligence artificielle, puis lien vers nos experts
+    services = [
+        ('ux-ui', 'design', ('Design UX et UI', 'UX and UI design'),
+         ('Des interfaces claires et agréables pour vos clients, vos équipes et vos partenaires.', 'Clear, pleasant interfaces for your customers, teams and partners.'), None, None),
+        ('developpement', 'grid', ('Développement logiciel', 'Software development'),
+         ('Applications web et mobiles sur mesure, reliées à vos outils existants.', 'Custom web and mobile applications, connected to your existing tools.'), None, None),
+        ('intelligence-artificielle', 'data', ('Intelligence artificielle', 'Artificial intelligence'),
+         ('Assistants, analyses automatiques et aide à la décision, adaptés à votre activité.', 'Assistants, automatic analysis and decision support, tailored to your business.'), None, None),
+        ('nos-experts', 'partner', ('Nos experts', 'Our experts'),
+         ('Des spécialistes en finance, conformité, données et organisation pour étudier votre projet avec vous.', 'Specialists in finance, compliance, data and organisation to study your project with you.'),
+         'experts.html', ('Découvrir nos experts', 'Discover our experts')),
+    ]
+    hero = page_hero(T('Services', 'Services'), T('Outils & services', 'Tools & services'),
+                     T('Nos services pour les entreprises', 'Our services for businesses'),
+                     T('Au-delà de nos outils, nous concevons et accompagnons vos projets numériques : design, développement, intelligence artificielle et expertise.',
+                       'Beyond our tools, we design and support your digital projects: design, development, artificial intelligence and expertise.'),
+                     '<a class="btn btn-primary" href="experts.html#demande">%s</a>' % T('Parler à un expert', 'Talk to an expert'),
+                     profile_visual('design', 'design', '', False))
+    main = (hero + '<section class="section"><div class="container">%s%s</div></section>' % (
+        section_head(('Ce que nous faisons pour vous', 'What we do for you')),
+        svc_cards(services)) +
+        cta_strip(('Un projet à lancer ?', 'A project to start?'),
+                  ('Décrivez-nous votre besoin, nous revenons vers vous rapidement.', 'Describe your need, we will get back to you quickly.'),
+                  'experts.html#demande', ('Parler à un expert', 'Talk to an expert')))
+    page('services.html', 'Services | KAME GROUP', 'Services | KAME GROUP',
+         'Services KAME GROUP pour les entreprises : design UX et UI, développement logiciel, intelligence artificielle et accompagnement par nos experts.', main)
+
+    # 3. Nos experts : ce que les experts peuvent faire, et un formulaire de demande
+    areas = [
+        ('plan-investissement', 'trend', ('Plan d\'investissement', 'Investment plan'),
+         ('Structurer un projet, chiffrer ses besoins et préparer les dossiers pour les investisseurs et les banques.', 'Structure a project, cost its needs and prepare files for investors and banks.'), None, None),
+        ('plan-budgetaire', 'pie', ('Plan budgétaire', 'Budget plan'),
+         ('Construire un budget réaliste, suivre les dépenses et les recettes, anticiper la trésorerie.', 'Build a realistic budget, track spending and income, plan cash flow.'), None, None),
+        ('organisation', 'briefcase', ('Organisation et processus', 'Organisation and processes'),
+         ('Mettre en place des méthodes de travail simples, des documents à jour et des rôles clairs.', 'Set up simple working methods, up-to-date documents and clear roles.'), None, None),
+        ('conformite', 'shield', ('Conformité et réformes', 'Compliance and reforms'),
+         ('Suivre les réformes qui vous concernent, préparer vos documents et vos déclarations.', 'Follow the reforms that concern you, prepare your documents and filings.'), None, None),
+        ('donnees', 'data', ('Données et analyse', 'Data and analysis'),
+         ('Exploiter vos données pour mieux décider, avec des indicateurs compréhensibles par tous.', 'Use your data to decide better, with indicators everyone can understand.'), None, None),
+        ('partenariats', 'partner', ('Partenariats', 'Partnerships'),
+         ('Vous relier aux bons partenaires, banques, fintechs et institutions, selon votre projet.', 'Connect you with the right partners, banks, fintechs and institutions, for your project.'), None, None),
+    ]
+    f = Form('demande-expert')
+    form = f.wrap(
+        f.row(f.inp('entreprise', 'Entreprise', 'Company', req=True, ac='organization'), f.inp('nom', 'Nom et prénom', 'Full name', req=True, ac='name')) +
+        f.row(f.inp('email', 'E-mail', 'Email', 'email', req=True, ac='email'), f.inp('telephone', 'Téléphone', 'Phone', 'tel', req=True, ac='tel')) +
+        f.sel('besoin', 'Votre besoin', 'Your need', [('investissement', 'Plan d\'investissement', 'Investment plan'), ('budget', 'Plan budgétaire', 'Budget plan'),
+              ('organisation', 'Organisation et processus', 'Organisation and processes'), ('conformite', 'Conformité et réformes', 'Compliance and reforms'),
+              ('donnees', 'Données et analyse', 'Data and analysis'), ('partenariat', 'Partenariats', 'Partnerships')], req=True) +
+        f.area('message', 'Décrivez votre projet (facultatif)', 'Describe your project (optional)'),
+        submit=('Être mis en relation avec un expert', 'Be connected with an expert'))
+    hero = page_hero(T('Nos experts', 'Our experts'), T('Outils & services', 'Tools & services'),
+                     T('Des experts à vos côtés', 'Experts by your side'),
+                     T('Nos experts vous aident à étudier votre projet : investissement, budget, organisation, conformité, données et partenariats.',
+                       'Our experts help you study your project: investment, budget, organisation, compliance, data and partnerships.'),
+                     '<a class="btn btn-primary" href="#demande">%s</a>' % T('Être mis en relation', 'Get connected'),
+                     profile_visual('partner', 'partner', '', False))
+    main = (hero + '<section class="section"><div class="container">%s%s</div></section>' % (
+        section_head(('Ce que nos experts peuvent faire', 'What our experts can do')),
+        svc_cards(areas)) +
+        form_section(form, ('Demander une mise en relation', 'Request an introduction'),
+            ('Laissez vos coordonnées et votre besoin : un expert vous contacte.', 'Leave your details and your need: an expert will contact you.')))
+    page('experts.html', 'Nos experts | KAME GROUP', 'Our experts | KAME GROUP',
+         'Nos experts KAME GROUP : plan d\'investissement, plan budgétaire, organisation, conformité, données et partenariats.', main)
+
+
 def build_app_pages():
     # Merci
     main = ('<section class="page-hero" id="accueil"><div class="hex-pattern" aria-hidden="true"></div><div class="container page-hero-inner">'
@@ -2089,6 +2193,7 @@ def build_public_pages():
     index_page()
     build_profiles()
     build_other_pages()
+    build_service_pages()
     build_privacy()
     build_legal_pages()
 
