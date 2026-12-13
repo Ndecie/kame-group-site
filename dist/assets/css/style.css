@@ -1830,3 +1830,5 @@ html.com-discreet .com-shell .c-amt { filter: blur(7px); -webkit-user-select: no
   background: linear-gradient(180deg, #FFFFFF 0%, #F3FAF9 45%, #E6F5F3 100%);
 }
 #talent { background: linear-gradient(180deg, #E6F5F3 0%, #FFFFFF 100%); }
+
+.hero-visual .hero-pic { display: block; width: 100%; height: auto; border-radius: 22px; box-shadow: 0 30px 60px rgba(0,0,0,.28); }

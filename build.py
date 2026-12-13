@@ -1026,7 +1026,9 @@ def index_page():
                'KAME GROUP helps every business, in Gabon and beyond, grow with reliable tools, experts and up-to-date documents. It also gives investors from any country a clear framework to invest in the businesses that need them.'),
         aud_head=aud_head, aud_values=aud_values,
         cta1=T('Devenir membre', 'Become a member'), cta2=T('Découvrir nos outils', 'Explore our tools'),
-        hive=hive_scene(), edge=edge_svg(26, 'down'), hc=hc_shape(),
+        hive=('<img class="hero-pic" src="assets/img/hero-tableau.jpg" width="1672" height="941" decoding="async" '
+              + bi_attr('alt', 'Tableau de bord KAME GROUP sur un ordinateur portable, avec les indicateurs d\'un portefeuille', 'KAME GROUP dashboard on a laptop, showing portfolio indicators') + '>'),
+        edge=edge_svg(26, 'down'), hc=hc_shape(),
         tools_head=section_head(('Nos outils et services', 'Our tools &amp; services'),
                                 ('Des outils pour identifier, vérifier, sécuriser et faire grandir les activités de nos membres. Certains sont encore en construction : chaque lancement sera annoncé.',
                                  "Tools to identify, verify, secure and grow our members' activities. Some are still under construction: each launch will be announced.")),
