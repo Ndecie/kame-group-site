@@ -15,6 +15,132 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kamegroupe.com/"/>
   </url>
   <url>
+    <loc>https://kamegroupe.com/outils</loc>
+    <lastmod>2026-11-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kamegroupe.com/outils"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kamegroupe.com/en/outils"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kamegroupe.com/outils"/>
+  </url>
+  <url>
+    <loc>https://kamegroupe.com/en/outils</loc>
+    <lastmod>2026-11-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kamegroupe.com/outils"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kamegroupe.com/en/outils"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kamegroupe.com/outils"/>
+  </url>
+  <url>
+    <loc>https://kamegroupe.com/services</loc>
+    <lastmod>2026-11-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kamegroupe.com/services"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kamegroupe.com/en/services"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kamegroupe.com/services"/>
+  </url>
+  <url>
+    <loc>https://kamegroupe.com/en/services</loc>
+    <lastmod>2026-11-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kamegroupe.com/services"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kamegroupe.com/en/services"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kamegroupe.com/services"/>
+  </url>
+  <url>
+    <loc>https://kamegroupe.com/experts</loc>
+    <lastmod>2026-11-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kamegroupe.com/experts"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kamegroupe.com/en/experts"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kamegroupe.com/experts"/>
+  </url>
+  <url>
+    <loc>https://kamegroupe.com/en/experts</loc>
+    <lastmod>2026-11-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kamegroupe.com/experts"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kamegroupe.com/en/experts"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kamegroupe.com/experts"/>
+  </url>
+  <url>
+    <loc>https://kamegroupe.com/a-propos</loc>
+    <lastmod>2026-11-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kamegroupe.com/a-propos"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kamegroupe.com/en/a-propos"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kamegroupe.com/a-propos"/>
+  </url>
+  <url>
+    <loc>https://kamegroupe.com/en/a-propos</loc>
+    <lastmod>2026-11-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kamegroupe.com/a-propos"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kamegroupe.com/en/a-propos"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kamegroupe.com/a-propos"/>
+  </url>
+  <url>
+    <loc>https://kamegroupe.com/processus</loc>
+    <lastmod>2026-11-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kamegroupe.com/processus"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kamegroupe.com/en/processus"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kamegroupe.com/processus"/>
+  </url>
+  <url>
+    <loc>https://kamegroupe.com/en/processus</loc>
+    <lastmod>2026-11-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kamegroupe.com/processus"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kamegroupe.com/en/processus"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kamegroupe.com/processus"/>
+  </url>
+  <url>
+    <loc>https://kamegroupe.com/partenaires</loc>
+    <lastmod>2026-11-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kamegroupe.com/partenaires"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kamegroupe.com/en/partenaires"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kamegroupe.com/partenaires"/>
+  </url>
+  <url>
+    <loc>https://kamegroupe.com/en/partenaires</loc>
+    <lastmod>2026-11-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kamegroupe.com/partenaires"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kamegroupe.com/en/partenaires"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kamegroupe.com/partenaires"/>
+  </url>
+  <url>
+    <loc>https://kamegroupe.com/valeurs</loc>
+    <lastmod>2026-11-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kamegroupe.com/valeurs"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kamegroupe.com/en/valeurs"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kamegroupe.com/valeurs"/>
+  </url>
+  <url>
+    <loc>https://kamegroupe.com/en/valeurs</loc>
+    <lastmod>2026-11-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kamegroupe.com/valeurs"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kamegroupe.com/en/valeurs"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kamegroupe.com/valeurs"/>
+  </url>
+  <url>
+    <loc>https://kamegroupe.com/talent</loc>
+    <lastmod>2026-11-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kamegroupe.com/talent"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kamegroupe.com/en/talent"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kamegroupe.com/talent"/>
+  </url>
+  <url>
+    <loc>https://kamegroupe.com/en/talent</loc>
+    <lastmod>2026-11-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kamegroupe.com/talent"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kamegroupe.com/en/talent"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kamegroupe.com/talent"/>
+  </url>
+  <url>
+    <loc>https://kamegroupe.com/contact</loc>
+    <lastmod>2026-11-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kamegroupe.com/contact"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kamegroupe.com/en/contact"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kamegroupe.com/contact"/>
+  </url>
+  <url>
+    <loc>https://kamegroupe.com/en/contact</loc>
+    <lastmod>2026-11-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kamegroupe.com/contact"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kamegroupe.com/en/contact"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kamegroupe.com/contact"/>
+  </url>
+  <url>
     <loc>https://kamegroupe.com/partenaire</loc>
     <lastmod>2026-11-21</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://kamegroupe.com/partenaire"/>

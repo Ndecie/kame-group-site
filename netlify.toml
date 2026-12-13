@@ -133,3 +133,129 @@
   status = 302
   force = true
   conditions = {Language = ["en"]}
+
+[[redirects]]
+  from = "/outils.html"
+  to = "/en/outils.html"
+  status = 302
+  force = true
+  conditions = {Language = ["en"]}
+
+[[redirects]]
+  from = "/outils"
+  to = "/en/outils.html"
+  status = 302
+  force = true
+  conditions = {Language = ["en"]}
+
+[[redirects]]
+  from = "/services.html"
+  to = "/en/services.html"
+  status = 302
+  force = true
+  conditions = {Language = ["en"]}
+
+[[redirects]]
+  from = "/services"
+  to = "/en/services.html"
+  status = 302
+  force = true
+  conditions = {Language = ["en"]}
+
+[[redirects]]
+  from = "/experts.html"
+  to = "/en/experts.html"
+  status = 302
+  force = true
+  conditions = {Language = ["en"]}
+
+[[redirects]]
+  from = "/experts"
+  to = "/en/experts.html"
+  status = 302
+  force = true
+  conditions = {Language = ["en"]}
+
+[[redirects]]
+  from = "/a-propos.html"
+  to = "/en/a-propos.html"
+  status = 302
+  force = true
+  conditions = {Language = ["en"]}
+
+[[redirects]]
+  from = "/a-propos"
+  to = "/en/a-propos.html"
+  status = 302
+  force = true
+  conditions = {Language = ["en"]}
+
+[[redirects]]
+  from = "/processus.html"
+  to = "/en/processus.html"
+  status = 302
+  force = true
+  conditions = {Language = ["en"]}
+
+[[redirects]]
+  from = "/processus"
+  to = "/en/processus.html"
+  status = 302
+  force = true
+  conditions = {Language = ["en"]}
+
+[[redirects]]
+  from = "/partenaires.html"
+  to = "/en/partenaires.html"
+  status = 302
+  force = true
+  conditions = {Language = ["en"]}
+
+[[redirects]]
+  from = "/partenaires"
+  to = "/en/partenaires.html"
+  status = 302
+  force = true
+  conditions = {Language = ["en"]}
+
+[[redirects]]
+  from = "/valeurs.html"
+  to = "/en/valeurs.html"
+  status = 302
+  force = true
+  conditions = {Language = ["en"]}
+
+[[redirects]]
+  from = "/valeurs"
+  to = "/en/valeurs.html"
+  status = 302
+  force = true
+  conditions = {Language = ["en"]}
+
+[[redirects]]
+  from = "/talent.html"
+  to = "/en/talent.html"
+  status = 302
+  force = true
+  conditions = {Language = ["en"]}
+
+[[redirects]]
+  from = "/talent"
+  to = "/en/talent.html"
+  status = 302
+  force = true
+  conditions = {Language = ["en"]}
+
+[[redirects]]
+  from = "/contact.html"
+  to = "/en/contact.html"
+  status = 302
+  force = true
+  conditions = {Language = ["en"]}
+
+[[redirects]]
+  from = "/contact"
+  to = "/en/contact.html"
+  status = 302
+  force = true
+  conditions = {Language = ["en"]}

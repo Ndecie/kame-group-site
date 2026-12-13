@@ -20,7 +20,7 @@ UPDATED = '2026-11-21'
 UPDATED_FR, UPDATED_EN = '21 novembre 2026', 'November 21, 2026'
 OG_SIZE = (1200, 630)
 # Pages à proposer à Google (merci.html et 404.html restent hors de l'index)
-SITEMAP_PAGES = ['index.html', 'partenaire.html', 'commercant.html', 'entreprise.html', 'investisseur.html',
+SITEMAP_PAGES = ['index.html', 'outils.html', 'services.html', 'experts.html', 'a-propos.html', 'processus.html', 'partenaires.html', 'valeurs.html', 'talent.html', 'contact.html', 'partenaire.html', 'commercant.html', 'entreprise.html', 'investisseur.html',
                  'formations.html', 'connexion.html', 'confidentialite.html', 'conditions-utilisation.html', 'cookies.html',
                  'mentions-legales.html', 'tarifs-remboursements.html', 'accessibilite.html', 'suppression-donnees.html',
                  'plan-du-site.html']
@@ -38,7 +38,7 @@ SAME_AS = []
 # 'bi' : pages de l'application (connexion, espace membre, merci, 404) avec le bouton FR/EN qui bascule sur place.
 MODE = 'bi'
 CURRENT = 'index.html'
-PUBLIC_PAGES = ['index.html', 'investisseur.html', 'entreprise.html', 'commercant.html', 'partenaire.html', 'formations.html',
+PUBLIC_PAGES = ['index.html', 'outils.html', 'services.html', 'experts.html', 'a-propos.html', 'processus.html', 'partenaires.html', 'valeurs.html', 'talent.html', 'contact.html', 'investisseur.html', 'entreprise.html', 'commercant.html', 'partenaire.html', 'formations.html',
                 'confidentialite.html', 'conditions-utilisation.html', 'cookies.html', 'mentions-legales.html',
                 'tarifs-remboursements.html', 'accessibilite.html', 'suppression-donnees.html', 'plan-du-site.html']
 
@@ -102,6 +102,50 @@ SEO = {
         'Supprimer mes données | KAME GROUP', 'Delete my data | KAME GROUP',
         "Demandez l'accès, la correction ou la suppression de vos données personnelles chez KAME GROUP, et la fermeture de votre compte.",
         'Ask KAME GROUP to access, correct or delete your personal data, or to close your account.'),
+    'outils.html': (
+        'Outils KAME : identité numérique, conformité, données et score | KAME GROUP',
+        'KAME tools: digital identity, compliance, data and scoring | KAME GROUP',
+        "Les outils KAME pour les entreprises et les investisseurs au Gabon : KAME ID, KAME Check, KAME Data, KAME Score, KAME Registre et KAME Agro.",
+        'KAME tools for businesses and investors in Gabon: KAME ID, KAME Check, KAME Data, KAME Score, KAME Registre and KAME Agro.'),
+    'services.html': (
+        'Services numériques pour les entreprises : UX/UI, développement, IA | KAME GROUP',
+        'Digital services for businesses: UX/UI, development, AI | KAME GROUP',
+        "Services KAME GROUP pour les entreprises : design UX et UI, développement logiciel et intelligence artificielle, avec l'appui de nos experts.",
+        'KAME GROUP services for businesses: UX and UI design, software development and artificial intelligence, backed by our experts.'),
+    'experts.html': (
+        'Nos experts : finance, conformité, données | KAME GROUP',
+        'Our experts: finance, compliance, data | KAME GROUP',
+        "Les experts du réseau KAME GROUP vous aident à lire les résultats de vos outils KAME et à décider : investissement, budget, organisation, conformité.",
+        'Experts from the KAME GROUP network help you read the results of your KAME tools and decide: investment, budget, organisation, compliance.'),
+    'a-propos.html': (
+        'À propos de KAME GROUP, fintech gabonaise à Libreville | KAME GROUP',
+        'About KAME GROUP, a Gabonese fintech in Libreville | KAME GROUP',
+        "KAME GROUP, fintech gabonaise basée à Libreville, relie la confiance entre investisseurs et entreprises : notre mission, notre approche et nos engagements.",
+        'KAME GROUP, a Gabonese fintech based in Libreville, connects trust between investors and businesses: our mission, our approach and our commitments.'),
+    'processus.html': (
+        'Notre processus : comment ça marche, paiements compris | KAME GROUP',
+        'Our process: how it works, payments included | KAME GROUP',
+        "Comment fonctionne KAME GROUP pour les investisseurs, les entreprises et les partenaires, et comment se passent les paiements : jamais par KAME.",
+        'How KAME GROUP works for investors, businesses and partners, and how payments work: never through KAME.'),
+    'partenaires.html': (
+        'Nos partenaires : banques, fintechs, experts et institutions | KAME GROUP',
+        'Our partners: banks, fintechs, experts and institutions | KAME GROUP',
+        "Les partenaires de KAME GROUP apportent leurs solutions à nos membres au Gabon : paiements, conformité, expertise. Découvrez comment devenir partenaire.",
+        'KAME GROUP partners bring their solutions to our members in Gabon: payments, compliance, expertise. Find out how to become a partner.'),
+    'valeurs.html': (
+        'Nos valeurs : confiance, innovation, intégrité, collaboration | KAME GROUP',
+        'Our values: trust, innovation, integrity, collaboration | KAME GROUP',
+        "Les valeurs de KAME GROUP : confiance, innovation, intégrité et collaboration, et ce qu'elles changent concrètement pour nos membres.",
+        'The values of KAME GROUP: trust, innovation, integrity and collaboration, and what they change for our members.'),
+    'talent.html': (
+        'Talent : travailler chez KAME GROUP au Gabon | KAME GROUP',
+        'Talent: working at KAME GROUP in Gabon | KAME GROUP',
+        "Rejoindre KAME GROUP : candidatures spontanées pour les profils technologie, données, marketing, juridique et finance, et nos formations à venir.",
+        'Join KAME GROUP: spontaneous applications for technology, data, marketing, legal and finance profiles, and our upcoming training.'),
+    'contact.html': (
+        'Contact us | KAME GROUP', 'Contact us | KAME GROUP',
+        "Contactez KAME GROUP à Libreville : devenir membre, demander une démonstration, proposer un partenariat ou poser une question.",
+        'Contact KAME GROUP in Libreville: become a member, request a demo, propose a partnership or ask a question.'),
     'plan-du-site.html': (
         'Plan du site | KAME GROUP', 'Site map | KAME GROUP',
         'Plan du site KAME GROUP : toutes les pages.', 'KAME GROUP site map: all pages.'),
@@ -529,10 +573,20 @@ PROFILES = [
 VALUES = [
     (('Confiance', 'Trust'), ('Construire des relations fiables et durables.', 'Building reliable, lasting relationships.')),
     (('Innovation', 'Innovation'), ('Créer des réponses utiles aux besoins réels.', 'Creating useful answers to real needs.')),
-    (('Intelligence', 'Intelligence'), ('Comprendre, analyser et décider avec méthode.', 'Understanding, analysing and deciding with method.')),
     (('Intégrité', 'Integrity'), ('Agir avec honnêteté et responsabilité.', 'Acting with honesty and responsibility.')),
     (('Collaboration', 'Collaboration'), ('Faire progresser les idées et les équipes ensemble.', 'Moving ideas and teams forward together.')),
-    (('Excellence', 'Excellence'), ("Rechercher la qualité et l'amélioration continue.", 'Pursuing quality and continuous improvement.')),
+]
+
+# Menus de l'en-tête (mêmes liens dans le menu mobile et le pied de page)
+NAV_TOOLS = [
+    ('outils.html', 'grid', ('Outils KAME', 'KAME tools'), ('Identité, conformité, données, solvabilité', 'Identity, compliance, data, creditworthiness')),
+    ('services.html', 'design', ('Services', 'Services'), ('Design, développement, intelligence artificielle', 'Design, development, artificial intelligence')),
+    ('experts.html', 'users', ('Nos experts', 'Our experts'), ('Pour lire vos résultats et décider', 'To read your results and decide')),
+]
+NAV_GROUP = [
+    ('a-propos.html', 'building', ('À propos', 'About us'), ('Qui nous sommes et ce qui nous anime', 'Who we are and what drives us')),
+    ('processus.html', 'list', ('Notre processus', 'Our process'), ('Comment ça marche, paiements compris', 'How it works, payments included')),
+    ('partenaires.html', 'partner', ('Nos partenaires', 'Our partners'), ('Banques, fintechs, experts et institutions', 'Banks, fintechs, experts and institutions')),
 ]
 
 
@@ -636,27 +690,39 @@ def lang_switch():
             '<button type="button" data-set-lang="en" aria-pressed="false" lang="en">EN</button></div>')
 
 
+def nav_drop(uid, label, items):
+    # Menu déroulant : chaque entrée a son icône, son titre, une ligne d'explication et une flèche
+    links = ''.join(
+        '<a class="np-link" href="%s"%s style="--i:%d"><span class="np-ic">%s</span><span class="np-txt"><strong>%s</strong><small>%s</small></span>'
+        '<span class="np-chev">%s</span></a>'
+        % (u, ' aria-current="page"' if u == CURRENT else '', i, icon(ic, 20, 1.9), T(*t), T(*d), icon('right', 16, 2.2))
+        for i, (u, ic, t, d) in enumerate(items))
+    active = ' is-active' if any(u == CURRENT for u, _, _, _ in items) else ''
+    return ('<div class="nav-item" data-drop><button class="nav-link nav-trigger%s" type="button" aria-expanded="false" aria-controls="drop-%s">'
+            '<span>%s</span><span class="chev">%s</span></button>'
+            '<div class="nav-panel" id="drop-%s"><div class="np-inner">%s</div></div></div>'
+            % (active, uid, T(*label), icon('chevron', 16, 2.2), uid, links))
+
+
 def header(home, brand_href=None):
     h = home
-    tools = [('KAME ID', 'KAME ID'), ('KAME Check', 'KAME Check'), ('KAME Data', 'KAME Data'), ('KAME Score', 'KAME Score'),
-             ('KAME Registre', 'KAME Registre'), ('KAME Agro', 'KAME Agro')]
-    drop = ('<details class="nav-drop"><summary>%s %s</summary><div class="nav-panel">'
-            '<a href="outils.html">%s</a><a href="services.html">%s</a><a href="experts.html">%s</a></div></details>'
-            % (T('Outils &amp; services', 'Tools &amp; services'), '<span class="chev" aria-hidden="true">&#9662;</span>',
-               T('Outils KAME', 'KAME tools'), T('Services', 'Services'), T('Nos experts', 'Our experts')))
-    return ('<header class="site-header"><div class="container header-inner">%s<div class="header-spacer"></div>%s'
-            '<nav class="main-nav" %s>'
-            '<a href="%s#accueil">%s</a>%s'
-            '<a href="%s#valeurs">%s</a><a href="%s#talent">%s</a><a href="%s#contact">%s</a></nav>'
+    def link(href, fr, en, fname):
+        return '<a class="nav-link" href="%s"%s>%s</a>' % (href, ' aria-current="page"' if CURRENT == fname else '', T(fr, en))
+    nav = (link('%s#accueil' % h, 'Accueil', 'Home', 'index.html') +
+           nav_drop('outils', ('Outils &amp; services', 'Tools &amp; services'), NAV_TOOLS) +
+           nav_drop('groupe', ('Le groupe', 'The group'), NAV_GROUP) +
+           link('valeurs.html', 'Nos valeurs', 'Our values', 'valeurs.html') +
+           link('talent.html', 'Talent', 'Talent', 'talent.html'))
+    return ('<header class="site-header"><div class="container header-inner">%s<div class="header-spacer"></div>'
+            '<nav class="main-nav" %s>%s</nav>'
             '<div class="header-actions"><a class="link-login" href="connexion.html" data-guest>%s</a>'
             '<a class="link-login" href="espace-membre.html" data-member>%s</a>'
-            '<a class="btn btn-outline-light btn-sm" href="%s#rejoindre" data-guest>%s</a>'
-            '<button class="menu-toggle" type="button" aria-controls="drawer" aria-expanded="false" %s>%s</button></div></div>%s</header>'
-            % (brand(brand_href or h or '#accueil'), lang_switch(), bi_attr('aria-label', 'Navigation principale', 'Main navigation'),
-               h, T('Accueil', 'Home'), drop, 
-               h, T('Nos valeurs', 'Our values'), h, T('Talent', 'Talent'), h, T('Contact', 'Contact'),
-               T('Se connecter', 'Log in'), T('Mon espace', 'My space'), h, T('Devenir membre', 'Become a member'),
-               bi_attr('aria-label', 'Ouvrir le menu', 'Open the menu'), icon('menu', 24, 2), header_edge()))
+            '<a class="btn btn-header" href="contact.html">%s</a>'
+            '<button class="menu-toggle" type="button" aria-controls="drawer" aria-expanded="false" %s>%s</button></div></div>'
+            '<span class="scroll-progress" aria-hidden="true"></span></header>'
+            % (brand(brand_href or h or '#accueil'), bi_attr('aria-label', 'Navigation principale', 'Main navigation'), nav,
+               T('Se connecter', 'Log in'), T('Mon espace', 'My space'), T('Contact us', 'Contact us'),
+               bi_attr('aria-label', 'Ouvrir le menu', 'Open the menu'), icon('menu', 24, 2)))
 
 
 def member_header():
@@ -668,7 +734,7 @@ def member_header():
         ('#e-garde', 'garde', 'Sécurité et équipe', 'Security and team', ' data-biz-only'),
         ('#c-vitrine', 'merchant', 'Ma vitrine', 'My shop window', ' data-com-only'),
         ('#c-securite', 'garde', 'Sécurité et aides', 'Security and helpers', ' data-com-only'),
-        ('index.html#contact', 'help', 'Aide et support', 'Help &amp; support', ''),
+        ('contact.html', 'help', 'Aide et support', 'Help &amp; support', ''),
         ('index.html', 'home', 'Voir le site KAME GROUP', 'Visit the KAME GROUP site', ''),
     ]
     menu = ('<div class="mh-menu-head"><span class="mh-avatar" data-initial>K</span><div><strong data-first-name></strong>'
@@ -694,26 +760,26 @@ def member_header():
 
 def drawer(home, brand_href=None):
     h = home
-    links = [
-        ('%s#accueil' % h, 'Accueil', 'Home', ''),
-        ('%s#outils' % h, 'Nos outils et services', 'Tools &amp; services', ''), ('%s#paiements' % h, 'Paiements', 'Payments', ''),
-        ('%s#valeurs' % h, 'Nos valeurs', 'Our values', ''), ('%s#talent' % h, 'Talent', 'Talent', ''),
-        ('formations.html', 'Formations', 'Training', 'sub'), ('%s#rejoindre' % h, 'Devenir membre', 'Become a member', ''),
-        ('partenaire.html', 'Partenaire', 'Partner', 'sub'), ('commercant.html', 'Commerçant', 'Merchant', 'sub'),
-        ('entreprise.html', 'Entreprise', 'Business', 'sub'), ('investisseur.html', 'Investisseur', 'Investor', 'sub'),
-        ('%s#contact' % h, 'Contact', 'Contact', ''),
+    def a(u, ic, t, extra=''):
+        return '<a href="%s"%s%s>%s<span>%s</span></a>' % (u, ' aria-current="page"' if u == CURRENT else '', extra, icon(ic, 20, 1.9), T(*t))
+    groups = [
+        ('', a('%s#accueil' % h, 'home', ('Accueil', 'Home'))),
+        (T('Outils &amp; services', 'Tools &amp; services'), ''.join(a(u, ic, t) for u, ic, t, _ in NAV_TOOLS)),
+        (T('Le groupe', 'The group'), ''.join(a(u, ic, t) for u, ic, t, _ in NAV_GROUP)
+         + a('valeurs.html', 'heart', ('Nos valeurs', 'Our values')) + a('talent.html', 'star', ('Talent', 'Talent'))
+         + a('formations.html', 'book', ('Formations', 'Training'))),
     ]
-    guest_only = {'%s#rejoindre' % h, 'partenaire.html', 'commercant.html', 'entreprise.html', 'investisseur.html'}
-    nav = ''.join('<a href="%s"%s%s>%s</a>' % (u, (' class="%s"' % c) if c else '', ' data-guest' if u in guest_only else '', T(fr, en))
-                  for u, fr, en, c in links)
+    nav = ''.join('<div class="drawer-group">%s%s</div>' % (('<p class="drawer-title">%s</p>' % g) if g else '', links) for g, links in groups)
+    nav += ('<div class="drawer-group" data-guest><p class="drawer-title">%s</p>%s</div>'
+            % (T('Devenir membre', 'Become a member'), ''.join(a(p['page'], p['key'], p['name']) for p in PROFILES)))
     return ('<div class="drawer-backdrop"></div><aside id="drawer" class="drawer" aria-hidden="true" %s>'
             '<div class="drawer-head">%s<button class="drawer-close" type="button" %s>%s</button></div>'
-            '<nav %s>%s</nav><div class="drawer-foot">%s<a class="btn btn-light" href="connexion.html" data-guest>%s</a>'
-            '<a class="btn btn-light" href="espace-membre.html" data-member>%s</a>'
-            '<a class="btn btn-outline-light" href="%s#rejoindre" data-guest>%s</a></div></aside>'
+            '<nav %s>%s</nav><div class="drawer-foot">%s<a class="btn btn-outline" href="connexion.html" data-guest>%s</a>'
+            '<a class="btn btn-outline" href="espace-membre.html" data-member>%s</a>'
+            '<a class="btn btn-primary" href="contact.html">%s</a></div></aside>'
             % (bi_attr('aria-label', 'Menu', 'Menu'), brand(brand_href or h or '#accueil'), bi_attr('aria-label', 'Fermer le menu', 'Close the menu'),
                icon('close', 24, 2), bi_attr('aria-label', 'Menu du site', 'Site menu'), nav, lang_switch(),
-               T('Se connecter', 'Log in'), T('Mon espace', 'My space'), h, T('Devenir membre', 'Become a member')))
+               T('Se connecter', 'Log in'), T('Mon espace', 'My space'), T('Contact us', 'Contact us')))
 
 
 def honey():
@@ -736,27 +802,28 @@ def contact_lines(cls='info-line'):
 
 def footer(home, brand_href=None):
     h = home
-    nav = ''.join('<a href="%s">%s</a>' % (u, T(fr, en)) for u, fr, en in [
-        ('%s#outils' % h, 'Nos outils et services', 'Tools &amp; services'),
-        ('%s#paiements' % h, 'Paiements', 'Payments'), ('%s#talent' % h, 'Talent', 'Talent'), ('formations.html', 'Formations', 'Training')])
-    members = ''.join('<a href="%s">%s</a>' % (p['page'], T(*p['name'])) for p in PROFILES) + '<a href="connexion.html" data-guest>%s</a><a href="espace-membre.html" data-member>%s</a>' % (T('Se connecter', 'Log in'), T('Mon espace', 'My space'))
-    contact = ''.join('<span>%s</span>' % CITY if True else '' for _ in [0])
+    def col(title, links):
+        return '<nav class="footer-links" %s><p class="footer-title">%s</p>%s</nav>' % (
+            bi_attr('aria-label', title[0], title[1]), T(*title), ''.join('<a href="%s"%s>%s</a>' % (u, extra, T(*t)) for u, t, extra in links))
+    tools = [(u, t, '') for u, _, t, _ in NAV_TOOLS] + [('formations.html', ('Formations', 'Training'), '')]
+    group = [(u, t, '') for u, _, t, _ in NAV_GROUP] + [('valeurs.html', ('Nos valeurs', 'Our values'), ''), ('talent.html', ('Talent', 'Talent'), '')]
+    members = [(p['page'], p['name'], '') for p in PROFILES] + [('connexion.html', ('Se connecter', 'Log in'), ' data-guest'),
+                                                               ('espace-membre.html', ('Mon espace', 'My space'), ' data-member')]
+    contact = '<span>%s</span>' % CITY
     if CONTACT_EMAIL:
         contact += '<a href="mailto:%s">%s</a>' % (CONTACT_EMAIL, CONTACT_EMAIL)
     if CONTACT_PHONE:
         contact += '<a href="tel:%s">%s</a>' % (CONTACT_PHONE.replace(' ', ''), CONTACT_PHONE)
-    contact += '<a href="%s#contact">%s</a>' % (h, T('Nous écrire', 'Write to us'))
-    return ('<footer class="site-footer">%s<div class="container footer-inner"><div class="footer-grid">'
-            '<div class="footer-brand">%s<p class="slogan">%s</p><p class="small">%s</p></div>'
-            '<nav class="footer-links" %s><p class="footer-title">Navigation</p>%s</nav>'
-            '<div class="footer-links"><p class="footer-title">%s</p>%s</div>'
+    contact += '<a class="footer-cta" href="contact.html">%s %s</a>' % (T('Contact us', 'Contact us'), icon('arrow', 16, 2))
+    return ('<footer class="site-footer"><div class="footer-glow" aria-hidden="true"></div><div class="container footer-inner"><div class="footer-grid">'
+            '<div class="footer-brand">%s<p class="slogan">%s</p><p class="small">%s</p></div>%s%s%s'
             '<div class="footer-links"><p class="footer-title">Contact</p>%s</div></div>'
             '<div class="footer-bottom"><span>%s</span>%s</div></div></footer>'
-            % (edge_svg(12, 'up', phase=18), brand(brand_href or h or '#accueil'), T('Des solutions sûres et éclairées.', 'Secure and insightful solutions.'),
-               T('Groupe technologique et financier né au Gabon.', 'Technology and financial group born in Gabon.'),
-               bi_attr('aria-label', 'Liens du pied de page', 'Footer links'), nav, T('Espace membre', 'Member area'), members, contact,
-               T('© 2026 KAME GROUP. Tous droits réservés.', '© 2026 KAME GROUP. All rights reserved.'),
-               legal_links()))
+            % (brand(brand_href or h or '#accueil'), T('Des solutions sûres et éclairées.', 'Secure and insightful solutions.'),
+               T('Fintech gabonaise qui relie la confiance entre investisseurs et entreprises.', 'Gabonese fintech connecting trust between investors and businesses.'),
+               col(('Outils &amp; services', 'Tools &amp; services'), tools), col(('Le groupe', 'The group'), group),
+               col(('Espace membre', 'Member area'), members), contact,
+               T('© 2026 KAME GROUP. Tous droits réservés.', '© 2026 KAME GROUP. All rights reserved.'), legal_links()))
 
 
 def localize_en(html):
@@ -768,10 +835,11 @@ def localize_en(html):
 def page(fname, title_fr, title_en, desc_fr, main, home='index.html', noindex=False, base=None, brand_href=None, member=False, scripts=''):
     global CURRENT
     CURRENT = fname
-    body = ('<body>\n<a class="skip-link" href="#contenu">%s</a>\n%s\n%s\n%s\n<main id="contenu">\n%s\n</main>\n%s\n'
-            '%s<script src="assets/js/auth.js" defer></script>\n<script src="assets/js/main.js" defer></script>\n<script src="assets/js/consent.js" defer></script>\n</body>\n</html>\n'
-            % (T('Aller au contenu', 'Skip to content'), member_header() if member else header(home, brand_href),
-               '' if member else drawer(home, brand_href), honey(), main, footer(home, brand_href), scripts))
+    body = ('<body%s>\n<a class="skip-link" href="#contenu">%s</a>\n%s\n%s\n%s\n<main id="contenu">\n%s\n</main>\n%s\n'
+            '%s<script src="assets/js/auth.js" defer></script>\n<script src="assets/js/main.js" defer></script>\n'
+            '<script src="assets/js/fx.js" defer></script>\n<script src="assets/js/consent.js" defer></script>\n</body>\n</html>\n'
+            % ('' if member else ' class="pub"', T('Aller au contenu', 'Skip to content'), member_header() if member else header(home, brand_href),
+               '' if member else drawer(home, brand_href), honey() if member else '', main, footer(home, brand_href), scripts))
     html = head(title_fr, title_en, desc_fr, fname, noindex, base) + body
     out = DIST
     if MODE == 'en':
@@ -864,10 +932,86 @@ AGRI_TYPES = [('culture', 'Culture', 'Crop farming'), ('elevage', 'Élevage', 'L
 
 
 # ---------------------------------------------------------------- page d'accueil
+def kinetic(fr, en):
+    # Titre qui se dévoile mot par mot au chargement (le texte reste lisible sans animation)
+    def wrap(txt):
+        return ' '.join('<span class="kw"><span style="--i:%d">%s</span></span>' % (i, w) for i, w in enumerate(txt.split(' ')))
+    return T(wrap(fr), wrap(en)) if MODE != 'fr' else wrap(fr_typo(fr))
+
+
+# Notre constat (accueil) : le problème raconté sans écrire « Problématique »
+CONSTAT_HOME = dict(
+    eyebrow=('Notre constat', 'What we have seen'),
+    statement=('Nous avons constaté que la confiance manque entre ceux qui financent et ceux qui entreprennent.',
+               'We have seen that trust is missing between those who fund and those who build.'),
+    text=("C'est pour rétablir cette confiance que nous avons créé KAME GROUP.", 'We created KAME GROUP to restore that trust.'),
+    items=[
+        ('eye', ('Des entreprises difficiles à évaluer', 'Businesses that are hard to assess'),
+         ("Une grande partie de l'économie gabonaise fonctionne hors des circuits formels. Les entreprises y créent l'emploi, mais restent difficiles à évaluer de l'extérieur.",
+          'A large part of the Gabonese economy works outside formal channels. Businesses there create jobs, yet they are hard to assess from the outside.')),
+        ('shield', ('Des financeurs qui hésitent', 'Funders who hesitate'),
+         ("Sans informations fiables, les investisseurs, d'ici ou d'ailleurs, ne savent pas à qui faire confiance, et les banques hésitent à financer.",
+          'Without reliable information, investors, local or foreign, do not know whom to trust, and banks hesitate to lend.')),
+        ('agro', ('Des acteurs peu accompagnés', 'Players left without support'),
+         ("Agriculteurs, commerçants et petites entreprises manquent d'outils et d'experts pour structurer leur activité et la faire grandir.",
+          'Farmers, merchants and small businesses lack the tools and experts to structure their activity and grow it.')),
+    ])
+
+AUDIENCES = [
+    dict(key='investor', href='investisseur.html', who=('Investisseurs', 'Investors'), title=('Investissez en confiance', 'Invest with confidence'),
+         text=('Consultez des entreprises évaluées avec KAME Score et KAME Check, puis suivez leur évolution depuis votre espace.',
+               'Review businesses assessed with KAME Score and KAME Check, then follow how they grow from your space.')),
+    dict(key='business', href='entreprise.html', who=('Entreprises', 'Businesses'), title=('Devenez finançable', 'Become fundable'),
+         text=("Mettez de l'ordre dans vos finances, vos documents et votre conformité avec nos outils et nos experts, puis présentez-vous aux bons financeurs.",
+               'Get your finances, documents and compliance in order with our tools and experts, then meet the right funders.')),
+    dict(key='merchant', href='commercant.html', who=('Commerçants et particuliers', 'Merchants and individuals'), title=('Simplifiez votre quotidien', 'Simplify your day-to-day'),
+         text=('Vos ventes, vos crédits clients et votre identité numérique, réunis dans un espace simple.',
+               'Your sales, customer credit and digital identity, together in one simple space.')),
+    dict(key='agro', href='outils.html#kame-agro', who=('Agriculteurs', 'Farmers'), title=('Faites grandir votre exploitation', 'Grow your farm'),
+         text=("KAME Agro vous aide à suivre votre production, vos stocks et vos ventes, même si vous êtes peu à l'aise avec la technologie.",
+               'KAME Agro helps you track your production, stock and sales, even if you are not comfortable with technology.')),
+    dict(key='partner', href='partenaires.html', who=('Partenaires et experts', 'Partners and experts'), title=('Rejoignez notre réseau', 'Join our network'),
+         text=('Banques, fintechs, experts et institutions : proposez vos solutions à nos membres.',
+               'Banks, fintechs, experts and institutions: offer your solutions to our members.')),
+]
+
+
+def constat_section(c, sid='constat'):
+    items = ''.join('<li class="cs-item" data-reveal><span class="cs-ic">%s</span><div><h3>%s</h3><p>%s</p></div></li>'
+                    % (icon(ic, 24), T(*t), T(*d)) for ic, t, d in c['items'])
+    return ('<section class="section constat" id="%s"><div class="container cs-grid">'
+            '<div class="cs-left"><div class="cs-sticky" data-reveal><p class="eyebrow">%s</p><h2 class="cs-statement" data-lit>%s</h2>'
+            '<span class="bar" aria-hidden="true"></span><p class="cs-text">%s</p></div></div>'
+            '<ol class="cs-list" data-progress>%s</ol></div></section>'
+            % (sid, T(*c['eyebrow']), T(*c['statement']), T(*c['text']), items))
+
+
+def solutions_section():
+    cards = ''.join(
+        '<a class="sol-card sol-%s spot" href="%s" data-reveal data-delay="%d"><span class="sol-ic">%s</span><span class="sol-who">%s</span>'
+        '<h3>%s</h3><p>%s</p><span class="sol-link">%s %s</span></a>'
+        % (a['key'], a['href'], i % 3, icon(a['key'], 26), T(*a['who']), T(*a['title']), T(*a['text']), T('Découvrir', 'Learn more'), icon('arrow', 18, 2))
+        for i, a in enumerate(AUDIENCES))
+    return ('<section class="section solutions" id="solutions"><div class="container">%s<div class="sol-grid">%s</div>'
+            '<p class="sol-note" data-reveal>%s<span data-guest> %s <a href="connexion.html">%s</a></span></p></div></section>'
+            % (section_head(('Une solution pour chacun', 'A solution for everyone'),
+                            ("KAME GROUP rétablit cette confiance en donnant à chacun les outils et l'accompagnement dont il a besoin. Choisissez votre profil.",
+                             'KAME GROUP restores that trust by giving everyone the tools and support they need. Choose your profile.'),
+                            ('Notre réponse', 'Our answer')),
+               cards, T("Notre équipe vérifie chaque inscription avant d'ouvrir votre espace.", 'Our team reviews every registration before opening your space.'),
+               T('Déjà membre ?', 'Already a member?'), T('Se connecter', 'Log in')))
+
+
+def cta_band(title, lead, buttons):
+    return ('<section class="cta-band"><div class="cta-glow" aria-hidden="true"></div><div class="container cta-inner"><div data-reveal>'
+            '<h2 class="title h2">%s</h2><p>%s</p></div><div class="cta-actions" data-reveal data-delay="1">%s</div></div></section>'
+            % (T(*title), T(*lead), buttons))
+
+
 def index_page():
     tools_slides = ''
     for i, t in enumerate(TOOLS):
-        cta_href = 'entreprise.html#demande' if t['key'] != 'design' else '#contact'
+        cta_href = 'entreprise.html#demande' if t['key'] != 'design' else 'contact.html'
         cta = T('Demander une démonstration', 'Request a demo') if t['key'] != 'design' else T('Parlons de votre plateforme', "Let's talk about your platform")
         tools_slides += (
             '<div class="tool-slide" role="group" aria-roledescription="diapositive" %s>'
@@ -883,81 +1027,20 @@ def index_page():
         '<p class="tool-kind">%s</p><h3 class="tool-name">%s</h3><p class="tool-desc">%s</p></div></button>'
         % (hc_shape(), icon(t['key'], 24), T(*t['kind']), t['name'], T(*t['desc'])) for t in TOOLS)
 
-    values = ''.join('<div class="value"><span class="value-hex" style="--i:%d" aria-hidden="true"></span><div><h3>%s</h3><p>%s</p></div></div>'
-                     % (i, T(*n), T(*d)) for i, (n, d) in enumerate(VALUES))
-    # Publics accueillis : chacun doit se reconnaître dès l'arrivée sur la page
-    AUDIENCES = [
-        (('Investisseurs', 'Investors'),
-         ('Trouvez des entreprises évaluées avec nos outils et investissez en connaissance de cause.',
-          'Find businesses assessed with our tools and invest with full knowledge.')),
-        (('Entreprises', 'Businesses'),
-         ('Finances, budget, organisation, documents et conformité : grandissez avec des experts à vos côtés.',
-          'Finance, budget, organisation, documents and compliance: grow with experts by your side.')),
-        (('Commerçants et particuliers', 'Merchants and individuals'),
-         ('Un espace simple pour votre identité numérique et vos démarches du quotidien.',
-          'A simple space for your digital identity and everyday procedures.')),
-        (('Agriculteurs', 'Farmers'),
-         ('KAME Agro pour suivre votre activité et accéder à nos services, même sans être à l\'aise avec la technologie.',
-          'KAME Agro to track your activity and access our services, even if you are not comfortable with technology.')),
-        (('Partenaires et experts', 'Partners and experts'),
-         ('Banques, fintechs, experts et institutions : connectez-vous à notre réseau d\'entreprises membres.',
-          'Banks, fintechs, experts and institutions: connect with our network of member businesses.')),
-    ]
-    aud_values = ''.join('<div class="value"><span class="value-hex" style="--i:%d" aria-hidden="true"></span><div><h3>%s</h3><p>%s</p></div></div>'
-                         % (i, T(*n), T(*d)) for i, (n, d) in enumerate(AUDIENCES))
-    NARR = [
-        ('01', ('Contexte', 'Context'),
-         ("Une grande partie de l'économie gabonaise fonctionne hors des circuits formels. Les entreprises y créent l'emploi, mais restent difficiles à évaluer de l'extérieur.",
-          'A large part of the Gabonese economy works outside formal channels. Businesses there create jobs, yet they are hard to assess from the outside.')),
-        ('02', ('Problématique', 'Problem'),
-         ("Les investisseurs ne savent pas à qui faire confiance, les banques hésitent à financer, et les agriculteurs et petits commerçants restent mal accompagnés.",
-          'Investors do not know whom to trust, banks hesitate to finance, and farmers and small merchants are poorly supported.')),
-        ('03', ('Solution', 'Solution'),
-         ("KAME GROUP relie investisseurs, entreprises et partenaires grâce à des outils de données et d'identité, et à des experts. L'argent ne transite jamais par KAME.",
-          'KAME GROUP connects investors, businesses and partners through data and identity tools, and through experts. Money never passes through KAME.')),
-    ]
-    narrative = ('<section class="section" id="contexte"><div class="container">%s<div class="narr-grid">%s</div></div></section>' % (
-        section_head(('Pourquoi KAME GROUP', 'Why KAME GROUP')),
-        ''.join('<article class="narr-card" data-reveal data-delay="%d"><span class="narr-num">%s</span><h3>%s</h3><p>%s</p></article>'
-                % (i % 4, n, T(*t), T(*d)) for i, (n, t, d) in enumerate(NARR))))
-    aud_head = section_head(('Une solution pour chacun', 'One solution for everyone'),
-                            ('Que vous investissiez, que vous dirigiez une entreprise ou que vous soyez partenaire, KAME GROUP a une place pour vous.',
-                             'Whether you invest, run a business or partner with us, KAME GROUP has a place for you.'))
-    slot_svg = '<svg viewBox="0 0 122 106" aria-hidden="true"><polygon points="%s" fill="rgba(255,255,255,.06)" stroke="#9FE1DA" stroke-width="1.6" stroke-dasharray="5 4"/></svg>' % hex_points(61, 53, 58)
-    slots = ''.join('<div class="pay-slot">%s<span>%s</span></div>' % (slot_svg, T('Partenaire PayTech à venir', 'PayTech partner coming soon')) for _ in range(3))
-
-    f = Form('contact')
-    contact_form = f.wrap(
-        f.row(f.inp('nom', 'Nom et prénom', 'Full name', req=True, ac='name'), f.inp('email', 'E-mail', 'Email', 'email', req=True, ac='email')) +
-        f.row(f.inp('telephone', 'Téléphone', 'Phone', 'tel', ac='tel'),
-              f.sel('sujet', 'Sujet', 'Subject', [('question', 'Une question', 'A question'), ('partenariat', 'Un partenariat', 'A partnership'),
-                                                   ('investissement', 'Un investissement', 'An investment'), ('formation', 'Les formations', 'Training'),
-                                                   ('autre', 'Autre', 'Other')])) +
-        f.area('message', 'Votre message', 'Your message', req=True),
-        submit=('Envoyer', 'Send'))
-
     main = '''
 <section class="hero" id="accueil">
-  <div class="hex-pattern" aria-hidden="true"></div>
   <div class="container hero-inner">
-    <div class="hero-text" data-reveal>
+    <div class="hero-text">
       <h1 class="hero-title"><span class="hero-kicker">%(kicker)s</span><span class="hero-slogan">%(h1)s</span></h1>
       <p class="lead">%(lead)s</p>
-      <div class="hero-actions"><a class="btn btn-light" href="#rejoindre" data-guest>%(cta1)s</a><a class="btn btn-outline-light" href="entreprise.html#demande">%(cta2)s</a></div>
+      <div class="hero-actions"><a class="btn btn-light" href="#solutions" data-guest>%(cta1)s</a><a class="btn btn-outline-light" href="entreprise.html#demande">%(cta2)s</a></div>
     </div>
-    <div class="hero-visual" data-reveal data-delay="1">%(hive)s</div>
   </div>
-  %(edge)s
+  <a class="scroll-cue" href="#constat" %(cue)s><span></span></a>
 </section>
 
-%(narrative)s
-<section class="section" id="apropos">
-  <div class="container">
-    %(aud_head)s
-    <div class="values-grid" data-reveal>%(aud_values)s</div>
-  </div>
-</section>
-
+%(constat)s
+%(solutions)s
 <section class="section tools" id="outils" data-tools>
   <div class="container">
     %(tools_head)s
@@ -976,84 +1059,20 @@ def index_page():
       <div class="grid-bee">%(grid_bee)s</div>
       <div class="tools-grid">%(minis)s</div>
     </div>
-  </div>
-</section>
-
-<section class="payments" id="paiements">
-  <div class="container">
-    <div class="pay-panel hc hc-dark" data-hc="16" data-reveal>%(hc)s<div class="hc-content">
-      <div class="pay-text">
-        <p class="eyebrow">%(pay_eyebrow)s</p>
-        <h2 class="title h2">%(pay_title)s</h2>
-        <p>%(pay_text)s</p>
-        <p>%(pay_text2)s</p>
-        <div><a class="btn btn-light" href="partenaire.html#paytech">%(pay_cta)s</a></div>
-      </div>
-      <div class="pay-slots">%(slots)s</div>
-    </div></div>
-  </div>
-</section>
-
-<section class="section bg-tint" id="valeurs">
-  <div class="container">
-    %(values_head)s
-    <div class="values-grid" data-reveal>%(values)s</div>
-  </div>
-</section>
-
-<section class="section" id="talent">
-  <div class="container talent-grid">
-    <div class="talent-text" data-reveal>
-      <p class="eyebrow">Talent</p>
-      <h2 class="title h2">%(talent_t)s</h2>
-      <span class="bar" aria-hidden="true"></span>
-      <span class="badge-soon">%(soon)s</span>
-      <p>%(talent_p)s</p>
-      <div><a class="btn btn-primary" href="formations.html">%(learn)s</a></div>
-    </div>
-    <div class="talent-visual hc hc-dark" data-hc="18" data-reveal data-delay="1">%(hc)s<div class="hc-content">
-      <div class="talent-bee">%(talent_bee)s</div>
-      <p class="soon">%(soon_big)s</p>
-      <p>%(talent_v)s</p>
-    </div></div>
-  </div>
-</section>
-
-<section class="section bg-tint join" id="rejoindre" data-guest>
-  <div class="return-bee" aria-hidden="true">%(return_bee)s</div>
-  <div class="container">
-    %(join_head)s
-    <div class="profiles-grid">%(profiles)s</div>
-    <div class="agri-note" data-reveal><span class="hex-icon">%(ic_agro)s</span><p>%(agri)s</p></div>
-    <p class="login-line">%(already)s <a href="connexion.html">%(login)s</a></p>
+    <p class="tools-more" data-reveal><a class="btn btn-outline" href="outils.html">%(more)s %(ic_arrow)s</a></p>
   </div>
 </section>
 
 %(band)s
-<section class="section" id="contact">
-  <div class="container contact-grid">
-    <div class="contact-info" data-reveal>
-      <p class="eyebrow">Contact</p>
-      <h2 class="title h2">%(contact_t)s</h2>
-      <span class="bar" aria-hidden="true"></span>
-      <p class="lead">%(contact_p)s</p>
-      %(contact_lines)s
-    </div>
-    <div class="contact-form-wrap" data-reveal data-delay="1"><div class="form-card">%(contact_form)s</div></div>
-  </div>
-</section>
 ''' % dict(
         kicker=T('KAME GROUP, la fintech gabonaise qui rend les entreprises fiables et finançables',
                  'KAME GROUP, the Gabonese fintech making businesses trustworthy and fundable'),
-        h1=T('Relier la confiance entre investisseurs et entreprises.', 'Connecting trust between investors and businesses.'),
+        h1=kinetic('Relier la confiance entre investisseurs et entreprises.', 'Connecting trust between investors and businesses.'),
         lead=T('KAME GROUP aide chaque entreprise, au Gabon comme ailleurs, à grandir avec des outils fiables, des experts et des documents à jour. Et il ouvre aux investisseurs de tous pays un cadre clair pour investir dans les entreprises qui en ont besoin.',
                'KAME GROUP helps every business, in Gabon and beyond, grow with reliable tools, experts and up-to-date documents. It also gives investors from any country a clear framework to invest in the businesses that need them.'),
-        aud_head=aud_head, aud_values=aud_values,
-        narrative=narrative,
         cta1=T('Devenir membre', 'Become a member'), cta2=T('Demander une démonstration', 'Request a demo'),
-        hive=('<img class="hero-pic" src="assets/img/hero-tableau.jpg" width="1672" height="941" decoding="async" '
-              + bi_attr('alt', 'Tableau de bord KAME GROUP sur un ordinateur portable, avec les indicateurs d\'un portefeuille', 'KAME GROUP dashboard on a laptop, showing portfolio indicators') + '>'),
-        edge=edge_svg(26, 'down'), hc=hc_shape(),
+        cue=bi_attr('aria-label', 'Découvrir la suite', 'Scroll to discover more'),
+        constat=constat_section(CONSTAT_HOME), solutions=solutions_section(),
         tools_head=section_head(('Nos outils et services', 'Our tools &amp; services'),
                                 ('Des outils pour identifier, vérifier, sécuriser et faire grandir les activités de nos membres. Certains sont encore en construction : chaque lancement sera annoncé.',
                                  "Tools to identify, verify, secure and grow our members' activities. Some are still under construction: each launch will be announced.")),
@@ -1063,36 +1082,11 @@ def index_page():
         prev_label=bi_attr('aria-label', 'Outil précédent', 'Previous tool'), next_label=bi_attr('aria-label', 'Outil suivant', 'Next tool'),
         ic_left=icon('left', 26, 2.4), ic_right=icon('right', 26, 2.4), slides=tools_slides,
         grid_bee=presenter_bee('grid', cls='bee-mini'), minis=minis,
-        pay_eyebrow=T('Paiements', 'Payments'), pay_title=T('Payez avec la PayTech de votre choix', 'Pay with the PayTech of your choice'),
-        pay_text=T("KAME GROUP n'a pas sa propre solution de paiement. Pour vos transactions, vous choisirez parmi les PayTech gabonaises partenaires. Nos partenaires de paiement seront bientôt annoncés.",
-                   'KAME GROUP does not run its own payment solution. For your transactions, you will choose among partner Gabonese PayTechs. Our payment partners will be announced soon.'),
-        pay_text2=T("Vous êtes une PayTech ? Devenez notre partenaire pour les paiements et l'envoi d'argent sur notre plateforme.",
-                    'Are you a PayTech? Become our partner for payments and money transfers on our platform.'),
-        pay_cta=T('Devenir partenaire', 'Become a partner'), slots=slots,
-        values_head=section_head(('Nos valeurs', 'Our values')), values=values,
-        talent_t=T('Former les talents de demain', "Training tomorrow's talent"), soon=T('Projet à venir', 'Coming soon'),
-        talent_p=T('Nous accompagnons les entreprises membres dans la formation de leurs équipes : prise en main de nos outils, digitalisation des documents, utilisation des plateformes de paiement et bonnes pratiques au travail.',
-                   'We help member businesses train their teams: getting started with our tools, digitising documents, using payment platforms and good workplace practices.'),
-        learn=T('En savoir plus', 'Learn more'), talent_bee=presenter_bee('book', P_CAP + P_BOOK, antennae=False, cls='bee-mini'),
-        soon_big=T('Bientôt', 'Coming soon'),
-        talent_v=T('Des formations pour les équipes des entreprises membres.', "Training for member businesses' teams."),
-        return_bee=presenter_bee('partner', cls='bee-mini'),
-        join_head=section_head(('Rejoignez KAME GROUP', 'Join KAME GROUP'),
-                               ("Choisissez votre profil. Notre équipe vérifie chaque inscription avant d'ouvrir votre espace.",
-                                'Choose your profile. Our team reviews every registration before opening your space.')),
-        profiles=''.join(profile_card(p, i % 4) for i, p in enumerate(PROFILES)), ic_agro=icon('agro', 24),
-        agri=T("<strong>Vous êtes dans l'agriculture ?</strong> Indiquez-le à l'inscription : nous vous proposerons KAME Agro.",
-               '<strong>Working in agriculture?</strong> Tell us when you register: we will offer you KAME Agro.'),
-        already=T('Déjà membre ?', 'Already a member?'), login=T('Se connecter', 'Log in'),
-        contact_t=T('Parlons de votre projet', "Let's talk about your project"),
-        contact_p=T('Une question, un projet ou une idée de partenariat ? Écrivez-nous, notre équipe vous répondra.',
-                    'A question, a project or a partnership idea? Write to us and our team will get back to you.'),
-        band=('<section class="cta-band"><div class="container cta-inner"><div>'
-              '<h2 class="title h2">' + T('Prêt à grandir avec KAME GROUP ?', 'Ready to grow with KAME GROUP?') + '</h2>'
-              '<p>' + T('Rejoignez la communauté, ou demandez une démonstration pour votre entreprise.', 'Join the community, or request a demo for your business.') + '</p>'
-              '</div><div class="cta-actions"><a class="btn btn-light" href="#rejoindre" data-guest>' + T('Devenir membre', 'Become a member') + '</a>'
-              '<a class="btn btn-honey" href="entreprise.html#demande">' + T('Demander une démonstration', 'Request a demo') + '</a></div></div></section>'),
-        contact_lines=contact_lines(), contact_form=contact_form,
+        more=T('Voir chaque outil en détail', 'See each tool in detail'), ic_arrow=icon('arrow', 18, 2),
+        band=cta_band(('Prêt à grandir avec KAME GROUP ?', 'Ready to grow with KAME GROUP?'),
+                      ('Rejoignez la communauté, ou demandez une démonstration pour votre entreprise.', 'Join the community, or request a demo for your business.'),
+                      '<a class="btn btn-light" href="#solutions" data-guest>%s</a><a class="btn btn-honey" href="entreprise.html#demande">%s</a>'
+                      % (T('Devenir membre', 'Become a member'), T('Demander une démonstration', 'Request a demo'))),
     )
     page('index.html', 'KAME GROUP | Des solutions sûres et éclairées', 'KAME GROUP | Secure and insightful solutions',
          'KAME GROUP relie investisseurs et entreprises au Gabon et ailleurs. Outils de données, d\'identité numérique, de conformité et d\'analyse de solvabilité pour investir et grandir en confiance.',
@@ -1100,15 +1094,25 @@ def index_page():
 
 
 # ---------------------------------------------------------------- pages intérieures
-def profile_visual(icon_key, bee_icon, extra='', antennae=True):
-    big = hex_points(176, 130, 92)
-    return ('<svg viewBox="0 0 300 260" aria-hidden="true" focusable="false">'
-            '<polygon points="%s" fill="#159E96"/><polygon points="%s" fill="none" stroke="#B8734F" stroke-width="2.5"/>'
-            '<polygon points="%s" fill="rgba(255,255,255,.12)"/><polygon points="%s" fill="#FFFFFF"/>'
-            '<g transform="translate(140 94) scale(3)" fill="none" stroke="#0E7C75" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">%s</g>'
-            '<svg x="-6" y="110" width="118" height="148" viewBox="0 0 120 150" overflow="visible">%s</svg></svg>'
-            % (hex_points(52, 52, 24), hex_points(282, 226, 16), hex_points(286, 40, 14), big, ICONS[icon_key],
-               presenter_bee(bee_icon, extra, antennae).replace('<svg class="bee-presenter" viewBox="0 0 120 150" aria-hidden="true" focusable="false">', '').replace('</svg>', '', 1).rsplit('</svg>', 1)[0] if False else presenter_inner(bee_icon, extra, antennae)))
+ORBIT = {
+    'grid': ('grid', ['id', 'score', 'data']), 'design': ('design', ['code', 'mobile', 'bulb']),
+    'partner': ('partner', ['link', 'shield', 'users']), 'investor': ('investor', ['score', 'trend', 'shield']),
+    'business': ('business', ['file', 'check', 'data']), 'merchant': ('merchant', ['cart', 'receipt', 'mobile']),
+    'book': ('book', ['star', 'users', 'check']), 'check': ('check', ['shield', 'star', 'ok']),
+    'garde': ('garde', ['lock', 'shield', 'eye']), 'pay': ('pay', ['coins', 'receipt', 'shield']),
+    'file': ('file', ['check', 'lock', 'info']), 'users': ('users', ['chat', 'star', 'link']),
+    'list': ('list', ['investor', 'business', 'pay']), 'chat': ('chat', ['mail', 'phone', 'pin']),
+    'heart': ('heart', ['shield', 'star', 'partner']), 'talent': ('users', ['bulb', 'code', 'star']),
+    'experts': ('users', ['data', 'pie', 'check']), 'brand': ('brand', ['shield', 'data', 'partner']),
+}
+
+
+def profile_visual(icon_key, bee_icon=None, extra='', antennae=True):
+    core, sats = ORBIT.get(icon_key, (icon_key if icon_key in ICONS else 'star', ['shield', 'data', 'star']))
+    core_html = ('<img src="assets/img/kame-symbole.png" alt="" width="64" height="82">' if core == 'brand' else icon(core, 48, 1.6))
+    return ('<div class="gv" aria-hidden="true"><span class="gv-halo"></span><span class="gv-ring"></span><span class="gv-ring r2"></span>'
+            '<div class="gv-orbit">%s</div><div class="gv-core">%s</div></div>'
+            % (''.join('<span class="gv-sat s%d">%s</span>' % (i + 1, icon(k, 22, 1.9)) for i, k in enumerate(sats)), core_html))
 
 
 def presenter_inner(icon_key, extra='', antennae=True):
@@ -1118,11 +1122,13 @@ def presenter_inner(icon_key, extra='', antennae=True):
 
 
 def page_hero(crumb, eyebrow, h1, lead, cta, visual):
-    return ('<section class="page-hero" id="accueil"><div class="hex-pattern" aria-hidden="true"></div>'
-            '<div class="container page-hero-inner"><div class="page-hero-text" data-reveal>'
-            '<p class="breadcrumb"><a href="index.html">%s</a> › %s</p><p class="eyebrow">%s</p><h1>%s</h1><p class="lead">%s</p>'
-            '<div class="hero-actions">%s</div></div><div class="page-hero-visual" data-reveal data-delay="1">%s</div></div>%s</section>'
-            % (T('Accueil', 'Home'), crumb, eyebrow, h1, lead, cta, visual, edge_svg(20, 'down')))
+    return ('<section class="page-hero" id="accueil"><div class="ph-deco" aria-hidden="true"><span class="ph-orb o1"></span>'
+            '<span class="ph-orb o2"></span><span class="ph-grid"></span></div>'
+            '<div class="container page-hero-inner"><div class="page-hero-text">'
+            '<p class="breadcrumb"><a href="index.html">%s</a><span class="sep" aria-hidden="true">/</span><span>%s</span></p>'
+            '<p class="eyebrow">%s</p><h1>%s</h1><p class="lead">%s</p>%s</div>'
+            '<div class="page-hero-visual">%s</div></div></section>'
+            % (T('Accueil', 'Home'), crumb, eyebrow, h1, lead, ('<div class="hero-actions">%s</div>' % cta) if cta else '', visual))
 
 
 def compact_hero(eyebrow, h1):
@@ -1185,15 +1191,35 @@ def account_section(key):
                ROLE_OF[key], T('Créer mon compte', 'Create my account'), T("J'ai déjà un compte", 'I already have an account'), li))
 
 
+CONSTAT_BY_PAGE = {
+    'investisseur.html': dict(
+        eyebrow=('Notre constat', 'What we have seen'),
+        statement=("Nous avons constaté qu'investir au Gabon reste difficile, faute d'informations fiables sur les entreprises.",
+                   'We have seen that investing in Gabon remains difficult, for lack of reliable information on businesses.'),
+        text=('Voici ce que KAME GROUP change pour vous.', 'Here is what KAME GROUP changes for you.'),
+        items=[
+            ('eye', ('Peu d’informations fiables', 'Little reliable information'),
+             ("Beaucoup d'entreprises se développent hors des circuits habituels : de l'extérieur, leur sérieux est difficile à mesurer.",
+              'Many businesses grow outside the usual channels: from the outside, how reliable they are is hard to measure.')),
+            ('shield', ('Pas de moyen simple de vérifier', 'No simple way to check'),
+             ("Un investisseur, gabonais ou étranger, n'a pas d'outil simple pour vérifier la fiabilité d'une entreprise.",
+              'An investor, Gabonese or foreign, has no simple tool to check how reliable a business is.')),
+            ('trend', ('Un suivi difficile dans le temps', 'Hard to follow over time'),
+             ("Une fois l'argent investi, suivre l'activité de l'entreprise reste compliqué.",
+              "Once the money is invested, following the business's activity remains complicated.")),
+        ]),
+}
+
 def profile_page(fname, key, title, lead, eyebrow_sec, feat, extra_sections, step_items, form_html, title_meta, desc_meta, bee_icon, bee_extra='', bee_ant=True, h1=None):
     # form_html : ancien formulaire de demande, remplacé par la création de compte (gardé pour mémoire)
     hero = page_hero(T(*title), T('Devenir membre', 'Become a member'), T(*(h1 or title)), T(*lead),
                      '<a class="btn btn-light" href="connexion.html?profil=%s#inscription" data-guest>%s</a>'
-                     '<a class="btn btn-outline-light" href="index.html#rejoindre" data-guest>%s</a>'
+                     '<a class="btn btn-outline-light" href="index.html#solutions" data-guest>%s</a>'
                      % (ROLE_OF[key], T('Créer mon compte', 'Create my account'), T('Tous les profils', 'All profiles')),
                      profile_visual(key, bee_icon, bee_extra, bee_ant))
     step_items = [ACCOUNT_STEP] + list(step_items[1:])
-    main = (hero +
+    narr = constat_section(CONSTAT_BY_PAGE[fname]) if fname in CONSTAT_BY_PAGE else ''
+    main = (hero + narr +
             '<section class="section"><div class="container">%s%s</div></section>' % (section_head(eyebrow_sec), feat) +
             extra_sections +
             '<section class="section"><div class="container">%s%s</div></section>' % (section_head(('Comment ça se passe', 'How it works')), steps(step_items)) +
@@ -1494,73 +1520,164 @@ def build_other_pages():
 
 
 def svc_cards(items):
-    return '<div class="svc-grid">%s</div>' % ''.join(
-        '<article class="svc-card" id="%s" data-reveal data-delay="%d"><span class="svc-icon">%s</span><h3>%s</h3><p>%s</p>%s</article>'
-        % (anchor, i % 4, icon(k, 26), T(*t), T(*d), ('<a class="svc-link" href="%s">%s</a>' % (link, T(*lk)) if link else ''))
-        for i, (anchor, k, t, d, link, lk) in enumerate(items))
+    return '<div class="svc-grid n%d">%s</div>' % (len(items), ''.join(
+        '<article class="svc-card spot" id="%s" data-reveal data-delay="%d"><span class="svc-icon">%s</span><h3>%s</h3><p>%s</p>%s</article>'
+        % (anchor, i % 3, icon(k, 26), T(*t), T(*d), ('<a class="svc-link" href="%s">%s %s</a>' % (link, T(*lk), icon('arrow', 16, 2)) if link else ''))
+        for i, (anchor, k, t, d, link, lk) in enumerate(items)))
+
+
+def timeline(items):
+    # Étapes reliées par une ligne qui se remplit au défilement
+    return '<ol class="timeline" data-progress style="--n:%d">%s</ol>' % (len(items), ''.join(
+        '<li class="tl-step" data-reveal data-delay="%d"><span class="tl-num">%d</span><div><h3>%s</h3><p>%s</p></div></li>'
+        % (i % 3, i + 1, T(*t), T(*d)) for i, (t, d) in enumerate(items)))
 
 
 def cta_strip(title, lead, href, label):
-    return ('<section class="cta-band"><div class="container cta-inner"><div><h2 class="title h2">%s</h2><p>%s</p></div>'
-            '<div class="cta-actions"><a class="btn btn-honey" href="%s">%s</a></div></div></section>' % (T(*title), T(*lead), href, T(*label)))
+    return cta_band(title, lead, '<a class="btn btn-honey" href="%s">%s</a>' % (href, T(*label)))
+
+
+# Outils KAME : chaque outil se déploie dans un panneau de détail (lien direct possible : outils.html#kame-agro)
+TOOL_PAGE = [
+    dict(anchor='kame-id', key='id', name='KAME ID', kind=('Identité numérique', 'Digital identity'),
+         short=('Identité numérique sécurisée pour les personnes et les entreprises.', 'Secure digital identity for people and businesses.'),
+         lead=("Notre outil d'ID numérique vérifie l'identité de vos clients en ligne, avec leur pièce d'identité et un selfie, sans qu'ils aient à se déplacer. Il est proposé aux entreprises membres pour identifier leurs propres clients.",
+               "Our digital ID tool verifies your customers' identity online, using their ID document and a selfie, without them having to travel. Member businesses can use it to identify their own customers."),
+         points=[("Vérification à distance, avec la pièce d'identité et un selfie.", 'Remote verification, with an ID document and a selfie.'),
+                 ('Sans développeur : envoyez un lien ou un QR code, par exemple par WhatsApp, ou vérifiez vos clients au guichet.', 'No developer needed: send a link or a QR code, for example by WhatsApp, or verify customers at the counter.'),
+                 ('Avec un développeur : intégrez KAME ID à votre plateforme, avec un bouton « Vérifier mon identité ».', 'With a developer: build KAME ID into your platform, with a “Verify my identity” button.'),
+                 ('KAME l’utilise aussi pour vérifier chacun de ses membres.', 'KAME also uses it to verify each of its members.')],
+         who=('Les entreprises membres qui doivent identifier leurs clients : commerces, institutions financières, plateformes en ligne.',
+              'Member businesses that need to identify their customers: shops, financial institutions, online platforms.'), status=None),
+    dict(anchor='kame-check', key='check', name='KAME Check', kind=('RegTech et conformité', 'RegTech and compliance'),
+         short=('Vérification des informations et conformité réglementaire.', 'Verification of information and regulatory compliance.'),
+         lead=("Notre outil RegTech contrôle la conformité de vos clients et de vos opérations : vérification d'identité (KYC) et lutte contre le blanchiment.",
+               'Our RegTech tool checks the compliance of your customers and operations: identity verification (KYC) and anti-money laundering.'),
+         points=[("Contrôle de l'identité de vos clients (KYC).", "Checks on your customers' identity (KYC)."),
+                 ('Vérification des informations et des documents fournis.', 'Verification of the information and documents provided.'),
+                 ('Aide à la lutte contre le blanchiment d’argent.', 'Support for the fight against money laundering.')],
+         who=('Les entreprises et les institutions qui ont des obligations de conformité.', 'Businesses and institutions with compliance obligations.'), status=None),
+    dict(anchor='kame-data', key='data', name='KAME Data', kind=('Données et analyse', 'Data and analytics'),
+         short=('Analyse et exploitation des données de vos activités.', 'Analysis and use of your business data.'),
+         lead=('Notre outil de Data &amp; Analytics vous donne des tableaux de bord clairs pour suivre votre activité et mieux décider.',
+               'Our Data &amp; Analytics tool gives you clear dashboards to track your activity and make better decisions.'),
+         points=[('Des tableaux de bord clairs sur vos ventes, vos dépenses et votre activité.', 'Clear dashboards on your sales, spending and activity.'),
+                 ('Des indicateurs compréhensibles par tous, pour mieux décider.', 'Indicators everyone can understand, to decide better.'),
+                 ('Pour les investisseurs : suivre l’évolution des entreprises qu’ils accompagnent.', 'For investors: follow how the businesses they back are doing.'),
+                 ('À venir : connecter vos propres données à la plateforme.', 'Coming soon: connect your own data to the platform.')],
+         who=('Les entreprises qui veulent piloter leur activité, et les investisseurs qui suivent leurs entreprises.',
+              'Businesses that want to steer their activity, and investors who follow their businesses.'), status=None),
+    dict(anchor='kame-score', key='score', name='KAME Score', kind=('Analyse de solvabilité', 'Creditworthiness analysis'),
+         short=('Analyse de fiabilité des entreprises, pour investir et prêter en confiance.', 'Reliability analysis of businesses, to invest and lend with confidence.'),
+         lead=("Notre outil d'analyse de solvabilité évalue la fiabilité d'une entreprise ou d'un commerçant à partir de ses documents et de son activité.",
+               'Our creditworthiness analysis tool assesses how reliable a business or merchant is, based on its documents and activity.'),
+         points=[('Une évaluation de la fiabilité à partir des documents et de l’activité.', 'A reliability assessment based on documents and activity.'),
+                 ('Un critère « Transparence » calculé de la même façon pour toutes les entreprises.', 'A “Transparency” criterion calculated the same way for every business.'),
+                 ('Un investisseur peut demander, par KAME, un document ou une information qui manque.', 'An investor can ask, through KAME, for a missing document or piece of information.'),
+                 ('Utile à une banque avant un prêt, et à un investisseur avant d’investir.', 'Useful to a bank before a loan, and to an investor before investing.')],
+         who=('Les banques, les investisseurs, et les entreprises qui veulent prouver leur sérieux.',
+              'Banks, investors, and businesses that want to prove they are reliable.'), status=None),
+    dict(anchor='kame-registre', key='registre', name='KAME Registre', kind=('Blockchain', 'Blockchain'),
+         short=("Registre des entreprises et des acteurs de l'écosystème.", 'Register of businesses and ecosystem players.'),
+         lead=('Grâce à la blockchain, vos dossiers et vos échanges restent traçables et vérifiables par chaque partie.',
+               'Thanks to blockchain, your records and exchanges remain traceable and verifiable by every party.'),
+         points=[('Un registre des entreprises et des acteurs de l’écosystème.', 'A register of businesses and ecosystem players.'),
+                 ('Un historique des dossiers et des échanges qui ne peut pas être modifié en secret.', 'A history of records and exchanges that cannot be changed in secret.'),
+                 ('Chaque partie peut vérifier les informations partagées.', 'Every party can check the information shared.')],
+         who=('Les entreprises, les investisseurs et les partenaires qui partagent des dossiers.', 'Businesses, investors and partners who share records.'),
+         status=('En construction', 'Under construction')),
+    dict(anchor='kame-agro', key='agro', name='KAME Agro', kind=('AgriTech', 'AgriTech'),
+         short=('Solutions pour une agriculture connectée, qui relie les agriculteurs aux services dont ils ont besoin.', 'Solutions for connected agriculture, linking farmers to the services they need.'),
+         lead=('Notre outil AgriTech accompagne les agriculteurs, les entreprises et les commerçants du secteur agricole avec des outils numériques adaptés à leur activité.',
+               'Our AgriTech tool supports farmers, businesses and merchants in the agricultural sector with digital tools suited to their activity.'),
+         points=[('Suivi de la production, des stocks et des ventes.', 'Tracking of production, stock and sales.'),
+                 ('Pensé pour les personnes peu à l’aise avec la technologie.', 'Designed for people who are not comfortable with technology.'),
+                 ('Un lien vers les services dont les agriculteurs ont besoin.', 'A link to the services farmers need.')],
+         who=('Les agriculteurs, les coopératives, et les entreprises et commerçants du secteur agricole.',
+              'Farmers, cooperatives, and businesses and merchants in the agricultural sector.'), status=None),
+]
+
+
+def tool_card(t, i):
+    status = ('<span class="pill-soon">%s</span>' % T(*t['status'])) if t['status'] else ''
+    pts = ''.join('<li>%s<span>%s</span></li>' % (icon('check', 18, 2.2), T(*pt)) for pt in t['points'])
+    detail = ('<div class="tc-detail"><div class="td-head"><span class="td-ic">%s</span><div><p class="td-kind">%s</p><h2 class="td-name">%s</h2></div>%s</div>'
+              '<p class="td-lead">%s</p><h3 class="td-sub">%s</h3><ul class="td-points">%s</ul>'
+              '<h3 class="td-sub">%s</h3><p class="td-who">%s</p>'
+              '<p class="td-expert">%s<span>%s <a href="experts.html">%s</a></span></p>'
+              '<div class="td-actions"><a class="btn btn-primary" href="entreprise.html#demande">%s</a><a class="btn btn-outline" href="contact.html">%s</a></div></div>'
+              % (icon(t['key'], 30), T(*t['kind']), t['name'], status, T(*t['lead']),
+                 T('Ce que fait %s' % t['name'], 'What %s does' % t['name']), pts, T('Pour qui ?', 'Who is it for?'), T(*t['who']),
+                 icon('users', 20, 2), T('Une fois l’outil en place, nos experts vous aident à lire vos résultats et à décider de la suite.',
+                                         'Once the tool is in place, our experts help you read your results and decide what comes next.'),
+                 T('Nos experts', 'Our experts'), T('Demander une démonstration', 'Request a demo'), T('Contactez-nous', 'Contact us')))
+    return ('<article class="tool-card spot" id="%s" data-reveal data-delay="%d"><div class="tc-top"><span class="tc-ic">%s</span>%s</div>'
+            '<p class="tc-kind">%s</p><h3 class="tc-name">%s</h3><p class="tc-desc">%s</p>'
+            '<details class="tc-more"><summary class="tc-open"><span>%s</span>%s</summary>%s</details></article>'
+            % (t['anchor'], i % 3, icon(t['key'], 26), status, T(*t['kind']), t['name'], T(*t['short']),
+               T('Voir le détail', 'See details'), icon('arrow', 18, 2), detail))
+
+
+def tool_sheet():
+    return ('<dialog class="tool-sheet" id="tool-sheet"><div class="ts-inner">'
+            '<button class="ts-close" type="button" data-sheet-close %s>%s</button>'
+            '<div class="ts-body" data-sheet-body></div>'
+            '<div class="ts-nav"><button type="button" class="ts-btn" data-sheet-prev>%s<span>%s</span></button>'
+            '<button type="button" class="ts-btn" data-sheet-next><span>%s</span>%s</button></div></div></dialog>'
+            % (bi_attr('aria-label', 'Fermer', 'Close'), icon('close', 22, 2), icon('left', 18, 2.2), T('Outil précédent', 'Previous tool'),
+               T('Outil suivant', 'Next tool'), icon('right', 18, 2.2)))
 
 
 def build_service_pages():
-    # 1. Outils KAME : les outils, sur une seule page (ID, Check, Data, Score, Registre, Agro)
-    tools = [
-        ('kame-id', 'id', ('KAME ID', 'KAME ID'), ('Identité numérique sécurisée pour les personnes et les entreprises.', 'Secure digital identity for people and businesses.'), None, None),
-        ('kame-check', 'check', ('KAME Check', 'KAME Check'), ('Vérification des informations et conformité réglementaire.', 'Verification of information and regulatory compliance.'), None, None),
-        ('kame-data', 'data', ('KAME Data', 'KAME Data'), ('Analyse et exploitation des données de vos activités.', 'Analysis and use of your business data.'), None, None),
-        ('kame-score', 'score', ('KAME Score', 'KAME Score'), ('Analyse de fiabilité des entreprises, pour investir et prêter en confiance.', 'Reliability analysis of businesses, to invest and lend with confidence.'), None, None),
-        ('kame-registre', 'registre', ('KAME Registre', 'KAME Registre'), ('Registre des entreprises et des acteurs de l\'écosystème. En construction.', 'Register of businesses and ecosystem players. Under construction.'), None, None),
-        ('kame-agro', 'agro', ('KAME Agro', 'KAME Agro'), ('Solutions pour une agriculture connectée, qui relie les agriculteurs aux services dont ils ont besoin.', 'Solutions for connected agriculture, linking farmers to the services they need.'), None, None),
-    ]
+    # 1. Outils KAME
     hero = page_hero(T('Outils KAME', 'KAME tools'), T('Outils & services', 'Tools & services'),
                      T('Les outils KAME', 'The KAME tools'),
                      T('Des outils pour identifier, vérifier, analyser et faire grandir les activités de nos membres. Certains sont encore en construction : chaque lancement sera annoncé.',
-                       'Tools to identify, verify, analyse and grow our members\' activities. Some are still under construction: each launch will be announced.'),
-                     '<a class="btn btn-primary" href="entreprise.html#demande">%s</a>' % T('Demander une démonstration', 'Request a demo'),
-                     profile_visual('grid', 'grid', '', False))
-    main = (hero + '<section class="section"><div class="container">%s%s</div></section>' % (
-        section_head(('Nos outils', 'Our tools')),
-        svc_cards([(a, k, t, d, None, None) for a, k, t, d, _, _ in tools])) +
-        cta_strip(('Quel outil vous convient ?', 'Which tool suits you?'),
+                       "Tools to identify, verify, analyse and grow our members' activities. Some are still under construction: each launch will be announced."),
+                     '<a class="btn btn-light" href="entreprise.html#demande">%s</a><a class="btn btn-outline-light" href="#outils-liste">%s</a>'
+                     % (T('Demander une démonstration', 'Request a demo'), T('Découvrir les outils', 'Explore the tools')),
+                     profile_visual('grid'))
+    main = (hero + '<section class="section" id="outils-liste"><div class="container">%s<div class="tool-grid">%s</div></div></section>' % (
+        section_head(('Nos outils', 'Our tools'), ('Cliquez sur un outil pour voir le détail : ce qu’il fait, pour qui, et comment l’essayer.',
+                                                   'Click a tool to see the details: what it does, who it is for, and how to try it.')),
+        ''.join(tool_card(t, i) for i, t in enumerate(TOOL_PAGE))) +
+        tool_sheet() +
+        cta_strip(('Quels sont les outils qui vous conviennent ?', 'Which tools suit you?'),
                   ('Dites-nous votre activité : nous vous indiquerons les outils utiles.', 'Tell us about your activity: we will tell you which tools are useful.'),
-                  'experts.html#demande', ('Parler à un expert', 'Talk to an expert'))
-    )
+                  'contact.html', ('Contactez-nous', 'Contact us')))
     page('outils.html', 'Outils KAME | KAME GROUP', 'KAME tools | KAME GROUP',
          'Les outils KAME : identité numérique, vérification, analyse de données, score de fiabilité, registre et agriculture connectée.', main)
 
-    # 2. Services : UX/UI, développement logiciel, intelligence artificielle, puis lien vers nos experts
+    # 2. Services
     services = [
         ('ux-ui', 'design', ('Design UX et UI', 'UX and UI design'),
          ('Des interfaces claires et agréables pour vos clients, vos équipes et vos partenaires.', 'Clear, pleasant interfaces for your customers, teams and partners.'), None, None),
-        ('developpement', 'grid', ('Développement logiciel', 'Software development'),
+        ('developpement', 'code', ('Développement logiciel', 'Software development'),
          ('Applications web et mobiles sur mesure, reliées à vos outils existants.', 'Custom web and mobile applications, connected to your existing tools.'), None, None),
-        ('intelligence-artificielle', 'data', ('Intelligence artificielle', 'Artificial intelligence'),
+        ('intelligence-artificielle', 'bulb', ('Intelligence artificielle', 'Artificial intelligence'),
          ('Assistants, analyses automatiques et aide à la décision, adaptés à votre activité.', 'Assistants, automatic analysis and decision support, tailored to your business.'), None, None),
-        ('nos-experts', 'partner', ('Nos experts', 'Our experts'),
-         ('Des spécialistes en finance, conformité, données et organisation pour étudier votre projet avec vous.', 'Specialists in finance, compliance, data and organisation to study your project with you.'),
+        ('nos-experts', 'users', ('Nos experts', 'Our experts'),
+         ('Une fois vos outils en place, des spécialistes vous aident à lire vos résultats et à décider de la suite.', 'Once your tools are in place, specialists help you read your results and decide what comes next.'),
          'experts.html', ('Découvrir nos experts', 'Discover our experts')),
     ]
     hero = page_hero(T('Services', 'Services'), T('Outils & services', 'Tools & services'),
                      T('Nos services pour les entreprises', 'Our services for businesses'),
-                     T('Au-delà de nos outils, nous concevons et accompagnons vos projets numériques : design, développement, intelligence artificielle et expertise.',
-                       'Beyond our tools, we design and support your digital projects: design, development, artificial intelligence and expertise.'),
-                     '<a class="btn btn-primary" href="experts.html#demande">%s</a>' % T('Parler à un expert', 'Talk to an expert'),
-                     profile_visual('design', 'design', '', False))
+                     T('Au-delà de nos outils, nous concevons et accompagnons vos projets numériques : design, développement et intelligence artificielle.',
+                       'Beyond our tools, we design and support your digital projects: design, development and artificial intelligence.'),
+                     '<a class="btn btn-light" href="contact.html">%s</a>' % T('Contactez-nous', 'Contact us'),
+                     profile_visual('design'))
     main = (hero + '<section class="section"><div class="container">%s%s</div></section>' % (
         section_head(('Ce que nous faisons pour vous', 'What we do for you')),
         svc_cards(services)) +
         cta_strip(('Un projet à lancer ?', 'A project to start?'),
                   ('Décrivez-nous votre besoin, nous revenons vers vous rapidement.', 'Describe your need, we will get back to you quickly.'),
-                  'experts.html#demande', ('Parler à un expert', 'Talk to an expert')))
+                  'contact.html', ('Contactez-nous', 'Contact us')))
     page('services.html', 'Services | KAME GROUP', 'Services | KAME GROUP',
          'Services KAME GROUP pour les entreprises : design UX et UI, développement logiciel, intelligence artificielle et accompagnement par nos experts.', main)
 
-    # 3. Nos experts : ce que les experts peuvent faire, et un formulaire de demande
+    # 3. Nos experts : ils interviennent une fois les outils en place, pour expliquer les résultats
     areas = [
-        ('plan-investissement', 'trend', ('Plan d\'investissement', 'Investment plan'),
+        ('plan-investissement', 'trend', ("Plan d'investissement", 'Investment plan'),
          ('Structurer un projet, chiffrer ses besoins et préparer les dossiers pour les investisseurs et les banques.', 'Structure a project, cost its needs and prepare files for investors and banks.'), None, None),
         ('plan-budgetaire', 'pie', ('Plan budgétaire', 'Budget plan'),
          ('Construire un budget réaliste, suivre les dépenses et les recettes, anticiper la trésorerie.', 'Build a realistic budget, track spending and income, plan cash flow.'), None, None),
@@ -1573,28 +1690,271 @@ def build_service_pages():
         ('partenariats', 'partner', ('Partenariats', 'Partnerships'),
          ('Vous relier aux bons partenaires, banques, fintechs et institutions, selon votre projet.', 'Connect you with the right partners, banks, fintechs and institutions, for your project.'), None, None),
     ]
+    how = [(('Vous utilisez les outils KAME', 'You use the KAME tools'),
+            ('KAME Data, KAME Score, KAME Check… vos résultats apparaissent dans votre espace.', 'KAME Data, KAME Score, KAME Check… your results appear in your space.')),
+           (('Un expert lit les résultats avec vous', 'An expert reads the results with you'),
+            ('Il vous explique ce que disent vos chiffres et vous aide à choisir les fonctions utiles à votre activité.', 'They explain what your figures say and help you choose the features that matter for your business.')),
+           (('Vous repartez avec un plan clair', 'You leave with a clear plan'),
+            ("Investissement, budget, organisation ou conformité : vous savez quoi faire ensuite.", 'Investment, budget, organisation or compliance: you know what to do next.'))]
     f = Form('demande-expert')
     form = f.wrap(
         f.row(f.inp('entreprise', 'Entreprise', 'Company', req=True, ac='organization'), f.inp('nom', 'Nom et prénom', 'Full name', req=True, ac='name')) +
         f.row(f.inp('email', 'E-mail', 'Email', 'email', req=True, ac='email'), f.inp('telephone', 'Téléphone', 'Phone', 'tel', req=True, ac='tel')) +
-        f.sel('besoin', 'Votre besoin', 'Your need', [('investissement', 'Plan d\'investissement', 'Investment plan'), ('budget', 'Plan budgétaire', 'Budget plan'),
+        f.sel('besoin', 'Votre besoin', 'Your need', [('investissement', "Plan d'investissement", 'Investment plan'), ('budget', 'Plan budgétaire', 'Budget plan'),
               ('organisation', 'Organisation et processus', 'Organisation and processes'), ('conformite', 'Conformité et réformes', 'Compliance and reforms'),
               ('donnees', 'Données et analyse', 'Data and analysis'), ('partenariat', 'Partenariats', 'Partnerships')], req=True) +
         f.area('message', 'Décrivez votre projet (facultatif)', 'Describe your project (optional)'),
         submit=('Être mis en relation avec un expert', 'Be connected with an expert'))
     hero = page_hero(T('Nos experts', 'Our experts'), T('Outils & services', 'Tools & services'),
-                     T('Des experts à vos côtés', 'Experts by your side'),
-                     T('Nos experts vous aident à étudier votre projet : investissement, budget, organisation, conformité, données et partenariats.',
-                       'Our experts help you study your project: investment, budget, organisation, compliance, data and partnerships.'),
-                     '<a class="btn btn-primary" href="#demande">%s</a>' % T('Être mis en relation', 'Get connected'),
-                     profile_visual('partner', 'partner', '', False))
-    main = (hero + '<section class="section"><div class="container">%s%s</div></section>' % (
-        section_head(('Ce que nos experts peuvent faire', 'What our experts can do')),
-        svc_cards(areas)) +
-        form_section(form, ('Demander une mise en relation', 'Request an introduction'),
-            ('Laissez vos coordonnées et votre besoin : un expert vous contacte.', 'Leave your details and your need: an expert will contact you.')))
+                     T('Des experts pour lire vos résultats', 'Experts to read your results'),
+                     T('Une fois vos outils KAME en place, nos experts vous aident à comprendre vos résultats, à choisir ce dont vous avez besoin et à décider de la suite. Ce sont des professionnels de notre réseau de partenaires.',
+                       'Once your KAME tools are in place, our experts help you understand your results, choose what you need and decide what comes next. They are professionals from our partner network.'),
+                     '<a class="btn btn-light" href="#demande">%s</a>' % T('Être mis en relation', 'Get connected'),
+                     profile_visual('experts'))
+    main = (hero +
+            '<section class="section"><div class="container">%s%s</div></section>' % (
+                section_head(('Comment nos experts vous accompagnent', 'How our experts support you')), timeline(how)) +
+            '<section class="section bg-soft"><div class="container">%s%s</div></section>' % (
+                section_head(('Ce que nos experts peuvent faire', 'What our experts can do')), svc_cards(areas)) +
+            form_section(form, ('Demander une mise en relation', 'Request an introduction'),
+                         ('Laissez vos coordonnées et votre besoin : un expert vous contacte.', 'Leave your details and your need: an expert will contact you.')))
     page('experts.html', 'Nos experts | KAME GROUP', 'Our experts | KAME GROUP',
-         'Nos experts KAME GROUP : plan d\'investissement, plan budgétaire, organisation, conformité, données et partenariats.', main)
+         "Nos experts KAME GROUP : plan d'investissement, plan budgétaire, organisation, conformité, données et partenariats.", main)
+
+
+def narrative_block(items, title, lead):
+    # Contexte / Problématique / Solution, réutilisable sur les pages publiques
+    cards = ''.join('<article class="narr-card" data-reveal data-delay="%d"><span class="narr-num">%s</span><h3>%s</h3><p>%s</p></article>'
+                    % (i % 4, n, T(*t), T(*d)) for i, (n, t, d) in enumerate(items))
+    return ('<section class="section" id="contexte"><div class="container">%s<div class="narr-grid">%s</div></div></section>'
+            % (section_head(title, lead), cards))
+
+
+def tabs(label, items):
+    # Onglets (un par public) ; sans JavaScript, tous les contenus restent visibles les uns sous les autres
+    tl = ''.join('<button class="tab" role="tab" type="button" id="tab-%s" aria-controls="panel-%s" aria-selected="%s" tabindex="%s">%s<span>%s</span></button>'
+                 % (tid, tid, 'true' if i == 0 else 'false', '0' if i == 0 else '-1', icon(ic, 20, 1.9), T(*lab)) for i, (tid, ic, lab, _) in enumerate(items))
+    panels = ''.join('<div class="tab-panel" role="tabpanel" id="panel-%s" aria-labelledby="tab-%s" tabindex="0">%s</div>' % (tid, tid, html)
+                     for tid, ic, lab, html in items)
+    return ('<div class="tabs" data-tabs><div class="tab-list" role="tablist" %s><span class="tab-ink" aria-hidden="true"></span>%s</div>'
+            '<div class="tab-panels">%s</div></div>' % (bi_attr('aria-label', label[0], label[1]), tl, panels))
+
+
+def pillars(items):
+    return '<div class="pillars">%s</div>' % ''.join(
+        '<a class="pillar spot" href="%s" data-reveal data-delay="%d"><span class="svc-icon">%s</span><h3>%s</h3><p>%s</p><span class="svc-link">%s %s</span></a>'
+        % (href, i % 3, icon(ic, 26), T(*t), T(*d), T(*lk), icon('arrow', 16, 2)) for i, (href, ic, t, d, lk) in enumerate(items))
+
+
+def build_more_pages():
+    # ---- Notre processus : un onglet par public, puis les paiements (jamais par KAME)
+    inv = [(('Créez votre compte', 'Create your account'), ('Vous vous inscrivez par e-mail ou avec votre compte Google. Notre équipe vérifie votre inscription.', 'You sign up by email or with your Google account. Our team reviews your registration.')),
+           (('Choisissez une entreprise', 'Choose a business'), ('Vous consultez les entreprises évaluées avec KAME Score et KAME Check, et vous demandez les documents qui manquent.', 'You review businesses assessed with KAME Score and KAME Check, and ask for any missing documents.')),
+           (('Investissez par un prestataire agréé', 'Invest through a licensed provider'), ("Vous investissez par une banque ou un opérateur de paiement partenaire. Les fonds ne passent jamais par KAME.", 'You invest through a partner bank or payment operator. Funds never pass through KAME.')),
+           (('Suivez votre investissement', 'Follow your investment'), ("Votre espace vous montre l'évolution des entreprises que vous accompagnez.", 'Your space shows how the businesses you back are doing.'))]
+    ent = [(('Créez votre compte', 'Create your account'), ('Vous décrivez votre activité ; notre équipe vérifie votre inscription avant d’ouvrir votre espace.', 'You describe your business; our team reviews your registration before opening your space.')),
+           (('Faites le point avec nos outils', 'Take stock with our tools'), ('KAME Data, KAME Check et KAME Score analysent vos finances, vos documents et votre conformité.', 'KAME Data, KAME Check and KAME Score analyse your finances, documents and compliance.')),
+           (('Construisez votre plan avec un expert', 'Build your plan with an expert'), ("Un expert lit vos résultats avec vous : plan d'investissement, budget, organisation.", 'An expert reads your results with you: investment plan, budget, organisation.')),
+           (('Rencontrez vos financeurs', 'Meet your funders'), ('Votre dossier à jour est visible des investisseurs et des partenaires adaptés.', 'Your up-to-date file is visible to the right investors and partners.'))]
+    par = [(('Présentez votre structure', 'Present your organisation'), ('Vous nous décrivez votre activité et les services que vous proposez.', 'You describe your activity and the services you offer.')),
+           (('Définissons l’intégration', 'Define the integration'), ("Nous choisissons ensemble le mode d'échange : rapport, accès ou connexion technique.", 'Together we choose how we exchange: reports, access or a technical connection.')),
+           (('Lancez un projet pilote', 'Run a pilot project'), ('Nous testons ensemble sur un périmètre limité, avant tout engagement large.', 'We test together on a limited scope before any wide commitment.')),
+           (('Déployez auprès des membres', 'Roll out to members'), ('Vos solutions sont proposées à nos membres, qui choisissent librement avec qui travailler.', 'Your solutions are offered to our members, who freely choose whom to work with.'))]
+    tab_html = tabs(('Le processus selon votre profil', 'The process for your profile'), [
+        ('investisseurs', 'investor', ('Investisseurs', 'Investors'), timeline(inv)),
+        ('entreprises', 'business', ('Entreprises', 'Businesses'), timeline(ent)),
+        ('partenaires', 'partner', ('Partenaires', 'Partners'), timeline(par)),
+    ])
+    payflow = ('<div class="payflow" data-reveal>'
+               '<div class="pf-node"><span class="pf-ic">%s</span><strong>%s</strong><small>%s</small></div>'
+               '<div class="pf-link" aria-hidden="true"><span></span></div>'
+               '<div class="pf-node pf-main"><span class="pf-ic">%s</span><strong>%s</strong><small>%s</small></div>'
+               '<div class="pf-link" aria-hidden="true"><span></span></div>'
+               '<div class="pf-node"><span class="pf-ic">%s</span><strong>%s</strong><small>%s</small></div></div>'
+               '<div class="pf-kame" data-reveal><img src="assets/img/kame-symbole.png" alt="" width="34" height="44"><p>%s</p></div>'
+               % (icon('investor', 26), T('Vous', 'You'), T('Investisseur ou client', 'Investor or customer'),
+                  icon('shield', 26), T('Prestataire agréé', 'Licensed provider'), T('Banque ou opérateur de paiement', 'Bank or payment operator'),
+                  icon('business', 26), T("L'entreprise", 'The business'), T('Qui reçoit les fonds', 'Which receives the funds'),
+                  T("<strong>KAME GROUP</strong> fournit les informations et les outils (KAME Score, KAME Check, suivi), <strong>jamais les fonds</strong>. KAME ne détient ni ne gère l'argent de ses membres. Nos partenaires de paiement seront bientôt annoncés.",
+                    '<strong>KAME GROUP</strong> provides the information and the tools (KAME Score, KAME Check, follow-up), <strong>never the funds</strong>. KAME neither holds nor manages its members\' money. Our payment partners will be announced soon.')))
+    main = (page_hero(T('Notre processus', 'Our process'), T('Le groupe', 'The group'), T('Notre processus', 'Our process'),
+                      T('Comment ça marche, étape par étape, selon votre profil : investisseur, entreprise ou partenaire. Et comment se passent les paiements.',
+                        'How it works, step by step, for your profile: investor, business or partner. And how payments work.'),
+                      '<a class="btn btn-light" href="#etapes">%s</a><a class="btn btn-outline-light" href="#paiements">%s</a>'
+                      % (T('Voir les étapes', 'See the steps'), T('Les paiements', 'Payments')),
+                      profile_visual('list')) +
+            '<section class="section" id="etapes"><div class="container">%s%s</div></section>' % (
+                section_head(('Comment ça marche', 'How it works'), ('Choisissez votre profil pour voir les étapes.', 'Choose your profile to see the steps.')), tab_html) +
+            '<section class="section bg-soft" id="paiements"><div class="container">%s%s</div></section>' % (
+                section_head(('Comment se passent les paiements ?', 'How do payments work?'),
+                             ('Les paiements ne passent jamais par KAME GROUP : ils sont traités par des prestataires tiers agréés.',
+                              'Payments never pass through KAME GROUP: they are processed by licensed third-party providers.')), payflow) +
+            cta_strip(('Une question sur le processus ?', 'A question about the process?'),
+                      ('Notre équipe vous explique chaque étape.', 'Our team will walk you through each step.'), 'contact.html', ('Contactez-nous', 'Contact us')))
+    page('processus.html', 'Notre processus | KAME GROUP', 'Our process | KAME GROUP',
+         'Comment ça marche chez KAME GROUP : le parcours pour les investisseurs, les entreprises et les partenaires, et qui traite les paiements.', main)
+
+    # ---- Nos valeurs : quatre valeurs, et ce qu'elles changent concrètement
+    vals = [('shield', 'Confiance', 'Trust', 'Construire des relations fiables et durables.', 'Building reliable, lasting relationships.',
+             'Chaque entreprise présentée est évaluée avec les mêmes règles, et chaque investisseur sait sur quoi il s’engage.',
+             'Every business presented is assessed under the same rules, and every investor knows what they are committing to.'),
+            ('bulb', 'Innovation', 'Innovation', 'Créer des réponses utiles aux besoins réels.', 'Creating useful answers to real needs.',
+             'Nous construisons des outils simples, pensés pour les réalités du Gabon : commerçants, agriculteurs, PME.',
+             'We build simple tools designed for the realities of Gabon: merchants, farmers, SMEs.'),
+            ('check', 'Intégrité', 'Integrity', 'Agir avec honnêteté et responsabilité.', 'Acting with honesty and responsibility.',
+             "Nous ne détenons jamais l'argent de nos membres et nous ne promettons aucun rendement.",
+             "We never hold our members' money and we promise no returns."),
+            ('partner', 'Collaboration', 'Collaboration', 'Faire progresser les idées et les équipes ensemble.', 'Moving ideas and teams forward together.',
+             'Comme les abeilles d’une ruche, investisseurs, entreprises, partenaires et experts avancent ensemble.',
+             'Like bees in a hive, investors, businesses, partners and experts move forward together.')]
+    cards = ''.join('<article class="value-card spot" data-reveal data-delay="%d"><span class="vc-num">0%d</span><span class="svc-icon">%s</span>'
+                    '<h3>%s</h3><p class="vc-tag">%s</p><p>%s</p></article>'
+                    % (i % 2, i + 1, icon(ic, 26), T(fr, en), T(tfr, ten), T(cfr, cen)) for i, (ic, fr, en, tfr, ten, cfr, cen) in enumerate(vals))
+    hero = page_hero(T('Nos valeurs', 'Our values'), T('Qui nous sommes', 'Who we are'), T('Nos valeurs', 'Our values'),
+                     T('Ce qui guide chacune de nos décisions, des outils que nous construisons aux partenaires que nous choisissons.',
+                       'What guides each of our decisions, from the tools we build to the partners we choose.'),
+                     '<a class="btn btn-light" href="processus.html">%s</a>' % T('Notre processus', 'Our process'),
+                     profile_visual('heart'))
+    main = (hero + '<section class="section"><div class="container">%s<div class="value-grid">%s</div></div></section>' % (
+        section_head(('Ce qui nous guide', 'What guides us')), cards) +
+        '<section class="section bg-soft"><div class="container">%s%s</div></section>' % (
+            section_head(('Nos engagements', 'Our commitments')),
+            svc_cards([('engagement-fonds', 'lock', ('Les fonds ne passent jamais par KAME', 'Funds never pass through KAME'),
+                        ('Les paiements sont traités par des prestataires tiers agréés.', 'Payments are processed by licensed third-party providers.'), 'processus.html#paiements', ('Les paiements', 'Payments')),
+                       ('engagement-rendement', 'info', ('Aucun rendement garanti', 'No guaranteed returns'),
+                        ("Nous donnons des informations fiables ; la décision d'investir vous appartient.", 'We provide reliable information; the decision to invest is yours.'), None, None),
+                       ('engagement-regles', 'check', ('Les mêmes règles pour tous', 'The same rules for everyone'),
+                        ('Chaque entreprise est évaluée selon les mêmes critères.', 'Every business is assessed against the same criteria.'), None, None),
+                       ('engagement-donnees', 'shield', ('Vos données protégées', 'Your data protected'),
+                        ('Aucun cookie publicitaire, et vos droits respectés.', 'No advertising cookies, and your rights respected.'), 'confidentialite.html', ('Confidentialité', 'Privacy'))])) +
+        cta_strip(('Vous partagez nos valeurs ?', 'Do you share our values?'),
+                  ('Rejoignez KAME GROUP, comme membre, partenaire ou membre de l’équipe.', 'Join KAME GROUP as a member, partner or team member.'),
+                  'talent.html', ('Travailler avec nous', 'Work with us')))
+    page('valeurs.html', 'Nos valeurs | KAME GROUP', 'Our values | KAME GROUP',
+         'Les valeurs de KAME GROUP : confiance, innovation, intégrité et collaboration.', main)
+
+    # ---- Talent : candidatures spontanées, et lien vers les formations
+    f = Form('candidature-talent')
+    form = f.wrap(
+        f.row(f.inp('nom', 'Nom et prénom', 'Full name', req=True, ac='name'), f.inp('email', 'E-mail', 'Email', 'email', req=True, ac='email')) +
+        f.row(f.inp('telephone', 'Téléphone', 'Phone', 'tel', ac='tel'), f.inp('ville', 'Ville', 'City', ac='address-level2')) +
+        f.sel('domaine', 'Votre domaine', 'Your field', [('tech', 'Technologie et développement', 'Technology and development'), ('data', 'Données et analyse', 'Data and analysis'),
+              ('marketing', 'Marketing et communication', 'Marketing and communication'), ('juridique', 'Juridique et conformité', 'Legal and compliance'),
+              ('finance', 'Finance et comptabilité', 'Finance and accounting'), ('autre', 'Autre', 'Other')]) +
+        f.area('message', 'Présentez-vous en quelques lignes (facultatif)', 'Introduce yourself in a few lines (optional)'),
+        submit=('Envoyer ma candidature', 'Send my application'))
+    hero = page_hero(T('Talent', 'Talent'), T('Rejoindre KAME', 'Join KAME'), T('Travaillez avec nous', 'Work with us'),
+                     T('Nous cherchons des personnes curieuses, rigoureuses et qui aiment construire des outils utiles. Envoyez-nous votre profil, même sans offre précise.',
+                       'We look for curious, rigorous people who enjoy building useful tools. Send us your profile, even without a specific job.'),
+                     '<a class="btn btn-light" href="#demande">%s</a><a class="btn btn-outline-light" href="formations.html">%s</a>'
+                     % (T('Envoyer ma candidature', 'Send my application'), T('Nos formations', 'Our training')),
+                     profile_visual('talent'))
+    main = (hero +
+            '<section class="section"><div class="container">%s%s</div></section>' % (
+                section_head(('Les profils que nous recherchons', 'The profiles we are looking for'),
+                             ('Nous n’avons pas d’offre ouverte pour le moment, mais nous étudions chaque candidature.', 'We have no open position at the moment, but we review every application.')),
+                svc_cards([('profil-tech', 'code', ('Technologie et développement', 'Technology and development'), ('Construire et sécuriser la plateforme KAME.', 'Build and secure the KAME platform.'), None, None),
+                           ('profil-data', 'data', ('Données et analyse', 'Data and analysis'), ('Donner du sens aux chiffres des entreprises.', "Make sense of businesses' figures."), None, None),
+                           ('profil-marketing', 'chat', ('Marketing et communication', 'Marketing and communication'), ('Faire connaître KAME auprès de nos publics.', 'Make KAME known to our audiences.'), None, None),
+                           ('profil-juridique', 'shield', ('Juridique, conformité et finance', 'Legal, compliance and finance'), ('Garder KAME fiable et conforme.', 'Keep KAME reliable and compliant.'), None, None)])) +
+            '<section class="section bg-soft"><div class="container"><div class="feature-band spot" data-reveal><span class="svc-icon">%s</span><div><p class="eyebrow">%s</p>'
+            '<h2 class="title h2">%s</h2><p class="lead">%s</p></div><a class="btn btn-outline" href="formations.html">%s %s</a></div></div></section>' % (
+                icon('book', 26), T('Formations', 'Training'), T('Former les talents de demain', "Training tomorrow's talent"),
+                T('Nous préparons des formations pour les équipes de nos entreprises membres : outils KAME, digitalisation des documents, paiements numériques.',
+                  "We are preparing training for our member businesses' teams: KAME tools, digitising documents, digital payments."),
+                T('Découvrir', 'Learn more'), icon('arrow', 16, 2)) +
+            form_section(form, ('Candidature spontanée', 'Spontaneous application'),
+                         ('Nous étudions chaque profil et revenons vers les candidats retenus.', 'We review every profile and get back to shortlisted candidates.')))
+    page('talent.html', 'Talent | KAME GROUP', 'Talent | KAME GROUP',
+         'Rejoindre KAME GROUP : candidatures spontanées pour les profils techniques, data, juridiques et marketing.', main)
+
+    # ---- Contact (visiteurs sans compte) : coordonnées puis formulaire
+    f = Form('contact')
+    form = f.wrap(
+        f.row(f.inp('nom', 'Nom et prénom', 'Full name', req=True, ac='name'), f.inp('email', 'E-mail', 'Email', 'email', req=True, ac='email')) +
+        f.row(f.inp('telephone', 'Téléphone', 'Phone', 'tel', req=True, ac='tel'), f.inp('entreprise', 'Entreprise (facultatif)', 'Company (optional)', ac='organization')) +
+        f.sel('sujet', 'Votre demande', 'Your request', [('inscription', 'Créer un compte ou devenir membre', 'Create an account or become a member'),
+              ('demo', 'Demander une démonstration', 'Request a demo'), ('partenariat', 'Proposer un partenariat', 'Propose a partnership'),
+              ('investir', 'Investir', 'Invest'), ('autre', 'Autre question', 'Other question')], req=True) +
+        f.area('message', 'Votre message', 'Your message', req=True),
+        submit=('Envoyer', 'Send'))
+    hero = page_hero(T('Contact', 'Contact'), T('Nous contacter', 'Get in touch'), T('Contact us', 'Contact us'),
+                     T('Vous voulez rejoindre KAME GROUP ou en savoir plus ? Laissez-nous vos coordonnées, nous vous répondons rapidement.',
+                       'Want to join KAME GROUP or learn more? Leave your details and we will reply quickly.'),
+                     '<a class="btn btn-light" href="#contact-form">%s</a>' % T('Envoyer un message', 'Send a message'),
+                     profile_visual('chat'))
+    main = (hero + '<section class="section" id="contact-form"><div class="container"><div class="two-col">'
+            '<div class="contact-aside" data-reveal><p class="eyebrow">%s</p><h2 class="title h2">%s</h2><span class="bar" aria-hidden="true"></span>'
+            '<div class="contact-lines">%s</div><p class="small">%s</p><p class="small" data-guest>%s <a href="connexion.html">%s</a></p></div>'
+            '<div class="form-card" data-reveal data-delay="1">%s</div></div></div></section>' % (
+                T('Contact', 'Contact'), T('Parlons-en', "Let's talk"), contact_lines(),
+                T('Nous répondons aux messages en français et en anglais.', 'We answer messages in French and English.'),
+                T('Déjà membre ?', 'Already a member?'), T('Se connecter', 'Log in'), form))
+    page('contact.html', 'Contact | KAME GROUP', 'Contact | KAME GROUP',
+         'Contactez KAME GROUP : e-mail, téléphone et formulaire pour rejoindre la plateforme, demander une démonstration ou proposer un partenariat.', main)
+
+    # ---- À propos
+    hero = page_hero(T('À propos', 'About us'), T('Le groupe', 'The group'), T('À propos de KAME GROUP', 'About KAME GROUP'),
+                     T('Une fintech gabonaise, basée à Libreville, qui relie la confiance entre investisseurs et entreprises.',
+                       'A Gabonese fintech, based in Libreville, connecting trust between investors and businesses.'),
+                     '<a class="btn btn-light" href="#mission">%s</a><a class="btn btn-outline-light" href="contact.html">%s</a>'
+                     % (T('Notre mission', 'Our mission'), T('Contact us', 'Contact us')),
+                     profile_visual('brand'))
+    mission = ('<section class="section" id="mission"><div class="container mission-grid"><div data-reveal><p class="eyebrow">%s</p>'
+               '<h2 class="mission-statement">%s</h2></div><div class="mission-text" data-reveal data-delay="1"><p class="lead">%s</p><p>%s</p></div></div></section>'
+               % (T('Notre mission', 'Our mission'), T('Relier la confiance entre investisseurs et entreprises.', 'Connecting trust between investors and businesses.'),
+                  T('KAME GROUP aide chaque entreprise, au Gabon comme ailleurs, à grandir avec des outils fiables, des experts et des documents à jour.',
+                    'KAME GROUP helps every business, in Gabon and beyond, grow with reliable tools, experts and up-to-date documents.'),
+                  T('Nous ouvrons aussi aux investisseurs de tous pays un cadre clair pour investir dans les entreprises qui en ont besoin. KAME GROUP est une entreprise en ligne, basée à Libreville, qui travaille avec ses membres où qu’ils soient.',
+                    'We also give investors from any country a clear framework to invest in the businesses that need them. KAME GROUP is an online company, based in Libreville, working with its members wherever they are.')))
+    what = ('<section class="section bg-soft"><div class="container">%s%s</div></section>'
+            % (section_head(('Ce que nous faisons', 'What we do')),
+               pillars([('outils.html', 'grid', ('Des outils', 'Tools'), ('KAME ID, KAME Check, KAME Data, KAME Score… pour identifier, vérifier et analyser.', 'KAME ID, KAME Check, KAME Data, KAME Score… to identify, verify and analyse.'), ('Nos outils', 'Our tools')),
+                        ('experts.html', 'users', ('Des experts', 'Experts'), ('Pour lire les résultats de vos outils et décider de la suite.', 'To read the results of your tools and decide what comes next.'), ('Nos experts', 'Our experts')),
+                        ('partenaires.html', 'partner', ('Un réseau de partenaires', 'A partner network'), ('Banques, fintechs, experts et institutions au service de nos membres.', 'Banks, fintechs, experts and institutions serving our members.'), ('Nos partenaires', 'Our partners'))])))
+    bee = ('<section class="section"><div class="container bee-band" data-reveal><div class="bee-mark"><img src="assets/img/kame-symbole.png" alt="" width="90" height="116"></div>'
+           '<div><p class="eyebrow">%s</p><h2 class="title h2">%s</h2><p class="lead">%s</p></div></div></section>'
+           % (T('Notre symbole', 'Our symbol'), T('Pourquoi une abeille ?', 'Why a bee?'),
+              T('Les abeilles travaillent ensemble, en harmonie : chacune a son rôle, et toute la ruche en profite. C’est l’image de KAME GROUP : investisseurs, entreprises, partenaires et experts qui avancent ensemble.',
+                'Bees work together in harmony: each has its role, and the whole hive benefits. That is the image of KAME GROUP: investors, businesses, partners and experts moving forward together.')))
+    commit = ('<section class="section bg-soft"><div class="container">%s%s<p class="center-link" data-reveal><a class="btn btn-outline" href="valeurs.html">%s %s</a></p></div></section>'
+              % (section_head(('Nos engagements', 'Our commitments')),
+                 svc_cards([('a-fonds', 'lock', ('Les fonds ne passent jamais par KAME', 'Funds never pass through KAME'), ('Les paiements sont traités par des prestataires tiers agréés.', 'Payments are processed by licensed third-party providers.'), None, None),
+                            ('a-rendement', 'info', ('Aucun rendement garanti', 'No guaranteed returns'), ("La décision d'investir vous appartient.", 'The decision to invest is yours.'), None, None),
+                            ('a-regles', 'check', ('Les mêmes règles pour tous', 'The same rules for everyone'), ('Chaque entreprise est évaluée selon les mêmes critères.', 'Every business is assessed against the same criteria.'), None, None)]),
+                 T('Découvrir nos valeurs', 'Discover our values'), icon('arrow', 16, 2)))
+    main = (hero + mission + what + bee + commit +
+            cta_strip(('Envie d’en savoir plus ?', 'Want to know more?'), ('Écrivez-nous, notre équipe vous répond.', 'Write to us, our team will reply.'),
+                      'contact.html', ('Contactez-nous', 'Contact us')))
+    page('a-propos.html', 'À propos | KAME GROUP', 'About us | KAME GROUP',
+         'À propos de KAME GROUP, fintech gabonaise basée à Libreville : notre mission, notre approche et nos engagements.', main)
+
+    # ---- Nos partenaires (pas de logo inventé : les emplacements restent « à venir »)
+    hero = page_hero(T('Nos partenaires', 'Our partners'), T('Le groupe', 'The group'), T('Nos partenaires', 'Our partners'),
+                     T('KAME GROUP met en avant les entreprises et les solutions gabonaises. Nos partenaires apportent leurs solutions à la plateforme, et nos membres choisissent avec qui travailler.',
+                       'KAME GROUP showcases Gabonese businesses and solutions. Our partners bring their solutions to the platform, and our members choose whom to work with.'),
+                     '<a class="btn btn-light" href="partenaire.html">%s</a><a class="btn btn-outline-light" href="#modele">%s</a>'
+                     % (T('Devenir partenaire', 'Become a partner'), T('Comment ça marche', 'How it works')),
+                     profile_visual('partner'))
+    model = timeline([(('Un appel à collaboration', 'A call for collaboration'), ('Nous lançons des appels quand nos membres ont un besoin : paiements, conformité, formation…', 'We launch calls when our members have a need: payments, compliance, training…')),
+                      (('Vos solutions sur la plateforme', 'Your solutions on the platform'), ('Vos services sont proposés à nos investisseurs, entreprises et commerçants, qui choisissent librement.', 'Your services are offered to our investors, businesses and merchants, who choose freely.')),
+                      (('KAME complète', 'KAME fills the gaps'), ("Quand aucune solution n'existe encore au Gabon, KAME la développe elle-même.", 'When no solution exists yet in Gabon, KAME builds it itself.'))])
+    kinds = svc_cards([('banques', 'building', ('Banques', 'Banks'), ('Financer les PME et accueillir les investisseurs.', 'Finance SMEs and welcome investors.'), None, None),
+                       ('fintechs', 'pay', ('Fintechs et paiements', 'Fintechs and payments'), ('Encaissements, transferts et services numériques.', 'Collections, transfers and digital services.'), None, None),
+                       ('experts', 'users', ('Experts et cabinets', 'Experts and firms'), ('Accompagner nos entreprises membres : juridique, fiscal, comptable, conformité.', 'Support our member businesses: legal, tax, accounting, compliance.'), None, None),
+                       ('institutions', 'shield', ('Institutions et organisations', 'Institutions and organisations'), ("Soutenir l'économie locale avec nous.", 'Support the local economy with us.'), None, None),
+                       ('ecoles', 'book', ('Écoles et formation', 'Schools and training'), ('Former les équipes de nos membres.', "Train our members' teams."), None, None)])
+    slots = ''.join('<div class="partner-slot" data-reveal data-delay="%d"><span>%s</span></div>' % (i, T('Bientôt annoncé', 'Coming soon')) for i in range(4))
+    main = (hero +
+            '<section class="section" id="modele"><div class="container">%s%s</div></section>' % (section_head(('Comment fonctionne le partenariat', 'How partnership works')), model) +
+            '<section class="section bg-soft"><div class="container">%s%s</div></section>' % (section_head(('Les partenaires que nous recherchons', 'The partners we are looking for')), kinds) +
+            '<section class="section"><div class="container">%s<div class="partner-slots">%s</div></div></section>' % (
+                section_head(('Ils nous rejoignent', 'They are joining us'), ('Nos premiers partenaires seront annoncés ici.', 'Our first partners will be announced here.')), slots) +
+            cta_strip(('Votre solution peut aider nos membres ?', 'Can your solution help our members?'),
+                      ('Présentez-nous votre structure : nous étudions chaque proposition.', 'Tell us about your organisation: we review every proposal.'),
+                      'partenaire.html', ('Devenir partenaire', 'Become a partner')))
+    page('partenaires.html', 'Nos partenaires | KAME GROUP', 'Our partners | KAME GROUP',
+         'Les partenaires de KAME GROUP : banques, fintechs, experts et institutions au service des membres.', main)
 
 
 def build_app_pages():
@@ -1731,7 +2091,7 @@ def auth_page():
                  afield('i', 'password', 'Mot de passe', 'Password', 'password', True, 'new-password', ' minlength="8"', ('Au moins 8 caractères.', 'At least 8 characters.')),
                  T('Activer mon compte', 'Activate my account')))
     closed = ('<div class="auth-panel center" id="auth-closed" hidden><span class="hex-icon big">%s</span><h2>%s</h2><p>%s</p>'
-              '<a class="btn btn-outline" href="index.html#contact">%s</a></div>'
+              '<a class="btn btn-outline" href="contact.html">%s</a></div>'
               % (icon('garde', 28), T("L'espace membre ouvre bientôt", 'The member area opens soon'),
                  T('La connexion n\'est pas encore activée. Revenez dans quelques jours, ou écrivez-nous.', 'Sign-in is not switched on yet. Please come back in a few days, or write to us.'),
                  T('Nous écrire', 'Write to us')))
@@ -1791,7 +2151,7 @@ def space_page():
     pending = ('<div class="space-panel" id="space-pending" hidden><span class="status-badge pending">%s</span>'
                '<h2>%s <span data-first-name></span> !</h2><p class="lead">%s</p><dl class="summary">%s</dl>'
                '<div class="hero-actions"><button type="button" class="btn btn-primary" data-refresh>%s</button>'
-               '<a class="btn btn-outline" href="index.html#contact">%s</a><button type="button" class="btn btn-outline" data-logout>%s</button></div></div>'
+               '<a class="btn btn-outline" href="contact.html">%s</a><button type="button" class="btn btn-outline" data-logout>%s</button></div></div>'
                % (T('En attente de validation', 'Awaiting approval'), T('Merci,', 'Thank you,'),
                   T("Votre compte a bien été créé. Notre équipe vérifie votre profil avant d'ouvrir votre accès à la plateforme. Nous vous préviendrons dès que ce sera fait.",
                     'Your account has been created. Our team is checking your profile before opening your access to the platform. We will let you know as soon as it is done.'),
@@ -1808,11 +2168,11 @@ def space_page():
             '<h2>%s <span data-first-name></span></h2><p class="ids" data-ids></p></div>'
             '<button type="button" class="btn btn-outline btn-sm" data-logout>%s</button></div>'
             '<div class="role-tabs" role="tablist" hidden></div>%s'
-            '<div class="space-next"><h3 class="dash-title">%s</h3><ul>%s</ul><p class="small">%s <a href="index.html#contact">%s</a></p></div></div>'
+            '<div class="space-next"><h3 class="dash-title">%s</h3><ul>%s</ul><p class="small">%s <a href="contact.html">%s</a></p></div></div>'
             % (T('Membre validé', 'Approved member'), T('Bonjour', 'Hello'), T('Se déconnecter', 'Log out'), dashes,
                T('Prochaines étapes', 'Next steps'), nxt, T('Une question ?', 'A question?'), T('Écrivez-nous', 'Write to us')))
     loading = '<div class="space-panel center" id="space-loading"><p class="loading">%s</p></div>' % T('Chargement de votre espace…', 'Loading your space…')
-    closed = ('<div class="space-panel center" id="space-closed" hidden><h2>%s</h2><p>%s</p><a class="btn btn-outline" href="index.html#contact">%s</a></div>'
+    closed = ('<div class="space-panel center" id="space-closed" hidden><h2>%s</h2><p>%s</p><a class="btn btn-outline" href="contact.html">%s</a></div>'
               % (T("L'espace membre ouvre bientôt", 'The member area opens soon'),
                  T("La connexion n'est pas encore activée. Revenez dans quelques jours.", 'Sign-in is not switched on yet. Please come back in a few days.'),
                  T('Nous écrire', 'Write to us')))
@@ -1938,8 +2298,8 @@ PRIVACY = [
     (('Quels sont vos droits ?', 'What are your rights?'),
      [('p', 'Selon la loi gabonaise n°001/2011 relative à la protection des données à caractère personnel, modifiée en 2023, vous pouvez à tout moment consulter vos informations, les faire corriger ou supprimer, retirer votre accord et vous opposer à leur utilisation.',
        'Under Gabonese Law No. 001/2011 on the protection of personal data, as amended in 2023, you can at any time see your information, have it corrected or deleted, withdraw your consent and object to its use.'),
-      ('p', "Pour cela, utilisez la page <a href=\"suppression-donnees.html\">Supprimer mes données</a> ou écrivez-nous depuis le <a href=\"index.html#contact\">formulaire de contact</a>. Nous répondons sous 30 jours au plus. Vous pouvez aussi vous adresser à l'Autorité pour la protection des données à caractère personnel et de la vie privée (APDPVP).",
-       'To do so, use the <a href="suppression-donnees.html">Delete my data</a> page or write to us using the <a href="index.html#contact">contact form</a>. We reply within 30 days at most. You can also contact the Gabonese data protection authority (APDPVP).')]),
+      ('p', "Pour cela, utilisez la page <a href=\"suppression-donnees.html\">Supprimer mes données</a> ou écrivez-nous depuis le <a href=\"contact.html\">formulaire de contact</a>. Nous répondons sous 30 jours au plus. Vous pouvez aussi vous adresser à l'Autorité pour la protection des données à caractère personnel et de la vie privée (APDPVP).",
+       'To do so, use the <a href="suppression-donnees.html">Delete my data</a> page or write to us using the <a href="contact.html">contact form</a>. We reply within 30 days at most. You can also contact the Gabonese data protection authority (APDPVP).')]),
     (('Comment les protégeons-nous ?', 'How do we protect it?'),
      [('p', "Le site est entièrement chiffré (HTTPS, le cadenas dans votre navigateur), protégé par des règles de sécurité strictes, et l'accès à vos informations est réservé aux personnes qui en ont besoin pour traiter votre demande.",
        'The whole website is encrypted (HTTPS, the padlock in your browser), and access to your information is limited to the people who need it to handle your request.')]),
@@ -2040,8 +2400,8 @@ def legal_page(fname, crumb, h1, lead, sections, meta_title, meta_desc, extra=''
     page(fname, meta_title[0] + ' | KAME GROUP', meta_title[1] + ' | KAME GROUP', meta_desc, main)
 
 
-CONTACT_FR = 'notre <a href="index.html#contact">formulaire de contact</a>'
-CONTACT_EN = 'our <a href="index.html#contact">contact form</a>'
+CONTACT_FR = 'notre <a href="contact.html">formulaire de contact</a>'
+CONTACT_EN = 'our <a href="contact.html">contact form</a>'
 
 TERMS = [
     (('Objet', 'Purpose'),
@@ -2195,7 +2555,9 @@ def build_legal_pages():
                DELETION, ('Supprimer mes données', 'Delete my data'),
                'Demandez l\'accès, la correction ou la suppression de vos données personnelles chez KAME GROUP, et la fermeture de votre compte.',
                extra=deletion_form())
-    groups = [(('Découvrir', 'Discover'), [('index.html', 'Accueil', 'Home'), ('formations.html', 'Formations', 'Training')]),
+    groups = [(('Découvrir', 'Discover'), [('index.html', 'Accueil', 'Home'), ('contact.html', 'Contact', 'Contact')]),
+              (('Outils et services', 'Tools and services'), [(u, t[0], t[1]) for u, _, t, _ in NAV_TOOLS] + [('formations.html', 'Formations', 'Training')]),
+              (('Le groupe', 'The group'), [(u, t[0], t[1]) for u, _, t, _ in NAV_GROUP] + [('valeurs.html', 'Nos valeurs', 'Our values'), ('talent.html', 'Talent', 'Talent')]),
               (('Espace membre', 'Member area'), [(p['page'], p['name'][0], p['name'][1]) for p in PROFILES] + [('connexion.html', 'Se connecter', 'Log in')]),
               (('Informations légales', 'Legal information'), [(u, fr, en) for u, fr, en in LEGAL_NAV if u != 'plan-du-site.html'])]
     body = ''.join('<h2>%s</h2><ul>%s</ul>' % (T(*g), ''.join('<li><a href="%s">%s</a></li>' % (u, T(fr, en)) for u, fr, en in items))
@@ -2211,6 +2573,7 @@ def build_public_pages():
     build_profiles()
     build_other_pages()
     build_service_pages()
+    build_more_pages()
     build_privacy()
     build_legal_pages()
 

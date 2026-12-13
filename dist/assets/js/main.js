@@ -33,6 +33,7 @@
   /* Pages de l'application (connexion, espace membre) : les liens vers les pages publiques
      mènent à la version française (racine) ou anglaise (/en/) selon la langue choisie */
   var PUBLIC_PAGES = ['index', 'investisseur', 'entreprise', 'commercant', 'partenaire', 'formations', 'confidentialite',
+    'outils', 'services', 'experts', 'a-propos', 'processus', 'partenaires', 'valeurs', 'talent', 'contact',
     'conditions-utilisation', 'cookies', 'mentions-legales', 'tarifs-remboursements', 'accessibilite', 'suppression-donnees', 'plan-du-site'];
   function localizeLinks(lang) {
     if (root.hasAttribute('data-lang-fixed')) return;
