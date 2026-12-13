@@ -34,3 +34,102 @@
   for = "/assets/fonts/*"
   [headers.values]
     Cache-Control = "public, max-age=31536000, immutable"
+
+# Langue automatique : anglais si le navigateur est en anglais, sinon français
+[[redirects]]
+  from = "/"
+  to = "/en/"
+  status = 302
+  force = true
+  conditions = {Language = ["en"]}
+
+[[redirects]]
+  from = "/accessibilite.html"
+  to = "/en/accessibilite.html"
+  status = 302
+  force = true
+  conditions = {Language = ["en"]}
+
+[[redirects]]
+  from = "/commercant.html"
+  to = "/en/commercant.html"
+  status = 302
+  force = true
+  conditions = {Language = ["en"]}
+
+[[redirects]]
+  from = "/conditions-utilisation.html"
+  to = "/en/conditions-utilisation.html"
+  status = 302
+  force = true
+  conditions = {Language = ["en"]}
+
+[[redirects]]
+  from = "/confidentialite.html"
+  to = "/en/confidentialite.html"
+  status = 302
+  force = true
+  conditions = {Language = ["en"]}
+
+[[redirects]]
+  from = "/cookies.html"
+  to = "/en/cookies.html"
+  status = 302
+  force = true
+  conditions = {Language = ["en"]}
+
+[[redirects]]
+  from = "/entreprise.html"
+  to = "/en/entreprise.html"
+  status = 302
+  force = true
+  conditions = {Language = ["en"]}
+
+[[redirects]]
+  from = "/formations.html"
+  to = "/en/formations.html"
+  status = 302
+  force = true
+  conditions = {Language = ["en"]}
+
+[[redirects]]
+  from = "/investisseur.html"
+  to = "/en/investisseur.html"
+  status = 302
+  force = true
+  conditions = {Language = ["en"]}
+
+[[redirects]]
+  from = "/mentions-legales.html"
+  to = "/en/mentions-legales.html"
+  status = 302
+  force = true
+  conditions = {Language = ["en"]}
+
+[[redirects]]
+  from = "/partenaire.html"
+  to = "/en/partenaire.html"
+  status = 302
+  force = true
+  conditions = {Language = ["en"]}
+
+[[redirects]]
+  from = "/plan-du-site.html"
+  to = "/en/plan-du-site.html"
+  status = 302
+  force = true
+  conditions = {Language = ["en"]}
+
+[[redirects]]
+  from = "/tarifs-remboursements.html"
+  to = "/en/tarifs-remboursements.html"
+  status = 302
+  force = true
+  conditions = {Language = ["en"]}
+
+[[redirects]]
+  from = "/suppression-donnees.html"
+  to = "/en/suppression-donnees.html"
+  status = 302
+  force = true
+  conditions = {Language = ["en"]}

@@ -1815,3 +1815,18 @@ html.com-discreet .com-shell .c-amt { filter: blur(7px); -webkit-user-select: no
 @media (prefers-reduced-motion: reduce) {
   .c-amt, .com-sell-btn, .com-pad button, .com-quick-btn { transition: none; }
 }
+
+/* ---- Accueil : dégradés fluides, même langage hexagonal ---- */
+.hero {
+  background:
+    radial-gradient(60% 80% at 88% 8%, rgba(159,225,218,.38) 0%, rgba(159,225,218,0) 62%),
+    radial-gradient(55% 65% at 8% 96%, rgba(21,158,150,.5) 0%, rgba(21,158,150,0) 66%),
+    linear-gradient(162deg, #0F4C53 0%, #145B63 38%, #159E96 78%, #7FD6CE 100%);
+}
+#apropos {
+  background: linear-gradient(180deg, #7FD6CE 0%, #CDEFEB 22%, #EEF9F8 60%, #FFFFFF 100%);
+}
+#outils {
+  background: linear-gradient(180deg, #FFFFFF 0%, #F3FAF9 45%, #E6F5F3 100%);
+}
+#talent { background: linear-gradient(180deg, #E6F5F3 0%, #FFFFFF 100%); }

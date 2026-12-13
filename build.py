@@ -623,6 +623,8 @@ def brand(href):
 
 
 def lang_switch():
+    # Plus de sélecteur FR/EN : la langue suit celle du navigateur (règle Netlify + lang.js)
+    return ''
     if MODE in ('fr', 'en'):
         # Page publique : FR et EN mènent à la même page dans l'autre langue
         return ('<div class="lang-switch" role="group" aria-label="Langue / Language">'
@@ -638,13 +640,14 @@ def header(home, brand_href=None):
     h = home
     return ('<header class="site-header"><div class="container header-inner">%s<div class="header-spacer"></div>%s'
             '<nav class="main-nav" %s>'
-            '<a href="%s#apropos">%s</a><a href="%s#outils">%s</a><a href="%s#talent">Talent</a><a href="%s#contact">Contact</a></nav>'
+            '<a href="%s#accueil">%s</a><a href="%s#apropos">%s</a><a href="%s#outils">%s</a><a href="%s#paiements">%s</a><a href="%s#valeurs">%s</a><a href="%s#talent">%s</a><a href="%s#contact">%s</a></nav>'
             '<div class="header-actions"><a class="link-login" href="connexion.html" data-guest>%s</a>'
             '<a class="link-login" href="espace-membre.html" data-member>%s</a>'
             '<a class="btn btn-outline-light btn-sm" href="%s#rejoindre" data-guest>%s</a>'
             '<button class="menu-toggle" type="button" aria-controls="drawer" aria-expanded="false" %s>%s</button></div></div>%s</header>'
             % (brand(brand_href or h or '#accueil'), lang_switch(), bi_attr('aria-label', 'Navigation principale', 'Main navigation'),
-               h, T('À propos', 'About'), h, T('Nos outils et services', 'Tools &amp; services'), h, h,
+               h, T('Accueil', 'Home'), h, T('À propos', 'About'), h, T('Outils &amp; services', 'Tools &amp; services'), h, T('Paiements', 'Payments'),
+               h, T('Nos valeurs', 'Our values'), h, T('Talent', 'Talent'), h, T('Contact', 'Contact'),
                T('Se connecter', 'Log in'), T('Mon espace', 'My space'), h, T('Devenir membre', 'Become a member'),
                bi_attr('aria-label', 'Ouvrir le menu', 'Open the menu'), icon('menu', 24, 2), header_edge()))
 

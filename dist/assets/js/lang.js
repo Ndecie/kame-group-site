@@ -7,8 +7,10 @@
       // on retient cette langue pour la connexion et l'espace membre
       localStorage.setItem('kame-lang', d.lang);
     } else {
+      // Langue automatique : celle du navigateur, sauf choix déjà mémorisé
       var l = localStorage.getItem('kame-lang');
-      if (l === 'en' || l === 'fr') d.lang = l;
+      if (l !== 'en' && l !== 'fr') l = String(navigator.language || 'fr').slice(0, 2).toLowerCase() === 'en' ? 'en' : 'fr';
+      d.lang = l;
     }
   } catch (e) {}
   // Membre connecté : le site affiche « Mon espace » et masque « Devenir membre » dès le chargement
