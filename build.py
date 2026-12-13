@@ -921,7 +921,7 @@ def index_page():
     <div class="hero-text" data-reveal>
       <h1 class="hero-title"><span class="hero-kicker">%(kicker)s</span><span class="hero-slogan">%(h1)s</span></h1>
       <p class="lead">%(lead)s</p>
-      <div class="hero-actions"><a class="btn btn-light" href="#rejoindre" data-guest>%(cta1)s</a><a class="btn btn-outline-light" href="#outils">%(cta2)s</a></div>
+      <div class="hero-actions"><a class="btn btn-light" href="#rejoindre" data-guest>%(cta1)s</a><a class="btn btn-outline-light" href="entreprise.html#demande">%(cta2)s</a></div>
     </div>
     <div class="hero-visual" data-reveal data-delay="1">%(hive)s</div>
   </div>
@@ -1025,7 +1025,7 @@ def index_page():
         lead=T('KAME GROUP aide chaque entreprise, au Gabon comme ailleurs, à grandir avec des outils fiables, des experts et des documents à jour. Et il ouvre aux investisseurs de tous pays un cadre clair pour investir dans les entreprises qui en ont besoin.',
                'KAME GROUP helps every business, in Gabon and beyond, grow with reliable tools, experts and up-to-date documents. It also gives investors from any country a clear framework to invest in the businesses that need them.'),
         aud_head=aud_head, aud_values=aud_values,
-        cta1=T('Devenir membre', 'Become a member'), cta2=T('Découvrir nos outils', 'Explore our tools'),
+        cta1=T('Devenir membre', 'Become a member'), cta2=T('Demander une démonstration', 'Request a demo'),
         hive=('<img class="hero-pic" src="assets/img/hero-tableau.jpg" width="1672" height="941" decoding="async" '
               + bi_attr('alt', 'Tableau de bord KAME GROUP sur un ordinateur portable, avec les indicateurs d\'un portefeuille', 'KAME GROUP dashboard on a laptop, showing portfolio indicators') + '>'),
         edge=edge_svg(26, 'down'), hc=hc_shape(),

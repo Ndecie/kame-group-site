@@ -1889,3 +1889,20 @@ body:has(#accueil.hero) .site-header { border-bottom: 1px solid #E3EEEE; }
     url("../img/hero-tableau.jpg") center / cover no-repeat, #FFFFFF; }
   .hero .hero-inner { padding-top: 56px; padding-bottom: 56px; }
 }
+
+/* ---- Accueil v3 : tout visible au chargement, alvéoles turquoise, accents jaune doré ---- */
+body:has(#accueil.hero) { --header-h: 62px; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='45' height='26' viewBox='0 0 45 26'%3E%3Cpath d='M7.5 0H22.5L30 13L22.5 26M30 13H45M7.5 0L0 13L7.5 26' fill='none' stroke='%23159E96' stroke-opacity='.11' stroke-width='1.1'/%3E%3C/svg%3E"); background-size: 90px 52px; background-attachment: scroll; }
+body:has(#accueil.hero) .site-header .main-nav a { font-size: 15px; }
+body:has(#accueil.hero) .site-header { height: var(--header-h); }
+.hero { min-height: min(540px, calc(100vh - 62px)); }
+.hero .hero-inner { padding-top: 36px; padding-bottom: 36px; gap: 20px 40px; }
+.hero .hero-text { gap: 14px; }
+.hero h1 { font-size: clamp(32px, 3.5vw, 48px); line-height: 1.08; }
+.hero .lead { font-size: 17px; line-height: 1.55; }
+.hero .hero-actions { margin-top: 2px; }
+.hero .btn-outline-light { border: 2px solid var(--honey); color: #8A5A00; background: #FFFFFF; }
+.hero .btn-outline-light:hover { background: var(--honey); color: #fff; }
+#apropos .bar, #outils .bar, #talent .bar { background: var(--honey); }
+#apropos .value:nth-child(-n+2) .value-hex { background: var(--honey); }
+#apropos .value:nth-child(-n+2) h3 { color: #8A5A00; }
+#apropos .value:nth-child(-n+2) { background: #FFFBF2; border-left: 3px solid var(--honey); padding-left: 14px; border-radius: 4px; }
