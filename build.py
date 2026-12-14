@@ -624,6 +624,115 @@ def structured_data(lang):
     return '<script type="application/ld+json">\n%s\n</script>\n' % data
 
 
+# Image d'aperçu propre à chaque page : titre de la page sur fond KAME (sinon l'image générale)
+OG_CARDS = {
+    'index.html': (('Relier la confiance entre investisseurs et entreprises', 'Connecting trust between investors and businesses'),
+                   ('Fintech gabonaise : identité numérique, conformité, données et score de solvabilité.', 'Gabonese fintech: digital identity, compliance, data and creditworthiness scoring.')),
+    'outils.html': (('Les outils KAME', 'The KAME tools'),
+                    ('KAME ID, KAME Check, KAME Data, KAME Score, KAME Registre et KAME Agro.', 'KAME ID, KAME Check, KAME Data, KAME Score, KAME Registre and KAME Agro.')),
+    'services.html': (('Nos services pour les entreprises', 'Our services for businesses'),
+                      ('Design UX et UI, développement logiciel et intelligence artificielle.', 'UX and UI design, software development and artificial intelligence.')),
+    'experts.html': (('Des experts pour lire vos résultats', 'Experts to read your results'),
+                     ('Investissement, budget, organisation et conformité.', 'Investment, budget, organisation and compliance.')),
+    'a-propos.html': (('À propos de KAME GROUP', 'About KAME GROUP'),
+                      ('Une fintech gabonaise, basée à Libreville, qui relie investisseurs et entreprises.', 'A Gabonese fintech, based in Libreville, connecting investors and businesses.')),
+    'processus.html': (('Notre processus', 'Our process'),
+                       ('Comment ça marche, étape par étape, paiements compris.', 'How it works, step by step, payments included.')),
+    'partenaires.html': (('Nos partenaires', 'Our partners'),
+                         ('Banques, fintechs, experts et institutions au service de nos membres.', 'Banks, fintechs, experts and institutions serving our members.')),
+    'valeurs.html': (('Nos valeurs', 'Our values'), ('Confiance, innovation, intégrité, collaboration.', 'Trust, innovation, integrity, collaboration.')),
+    'talent.html': (('Travaillez avec nous', 'Work with us'),
+                    ('Technologie, données, marketing, juridique et finance : envoyez-nous votre profil.', 'Technology, data, marketing, legal and finance: send us your profile.')),
+    'contact.html': (('Contact us', 'Contact us'),
+                     ('Devenir membre, demander une démonstration ou proposer un partenariat.', 'Become a member, request a demo or propose a partnership.')),
+    'investisseur.html': (('Investir au Gabon en confiance', 'Invest in Gabon with confidence'),
+                          ('Entreprises vérifiées, KAME Score et suivi clair de vos investissements.', 'Verified businesses, KAME Score and clear follow-up of your investments.')),
+    'entreprise.html': (('Faites grandir votre entreprise', 'Grow your business'),
+                        ('Des outils, des experts et des documents à jour pour rassurer vos financeurs.', 'Tools, experts and up-to-date documents to reassure your funders.')),
+    'commercant.html': (('Espace commerçant', 'Merchant space'),
+                        ('Vos ventes, vos crédits clients et votre identité numérique, au même endroit.', 'Your sales, customer credit and digital identity, in one place.')),
+    'partenaire.html': (('Devenir partenaire', 'Become a partner'),
+                        ('Proposez vos solutions aux membres de KAME GROUP.', 'Offer your solutions to KAME GROUP members.')),
+    'formations.html': (('Former les talents de demain', "Training tomorrow's talent"),
+                        ('Les formations KAME pour les équipes des entreprises membres.', "KAME training for member businesses' teams.")),
+}
+
+
+def og_path(fname, lang):
+    if fname not in OG_CARDS:
+        return 'assets/img/og-image.jpg'
+    return 'assets/img/og/%s%s.jpg' % ('en-' if lang == 'en' else '', fname[:-5])
+
+
+def build_og_images():
+    # Une image 1200 × 630 par page et par langue, avec les polices et les couleurs du site
+    from PIL import Image, ImageDraw, ImageFont, ImageFilter
+    import numpy as np
+    fdir = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'build_assets', 'fonts')
+    W, H = OG_SIZE
+    yy, xx = np.mgrid[0:H, 0:W].astype(np.float32)
+    t = np.clip((xx / W) * 0.62 + (yy / H) * 0.38, 0, 1)
+    t = t * t * (3 - 2 * t)  # dégradé adouci (et non linéaire)
+    c0, c1 = np.array([11, 58, 64], np.float32), np.array([21, 158, 150], np.float32)
+    bg = (c0[None, None, :] * (1 - t[..., None]) + c1[None, None, :] * t[..., None])
+    glow = np.exp(-(((xx - W * 0.92) / 360) ** 2 + ((yy - H * 1.05) / 300) ** 2))[..., None]
+    bg = bg * (1 - 0.35 * glow) + np.array([232, 169, 58], np.float32) * 0.35 * glow
+    base = Image.fromarray(np.clip(bg, 0, 255).astype('uint8'), 'RGB')
+    sym = Image.open(os.path.join(DIST, 'assets', 'img', 'kame-symbole.png')).convert('RGBA')
+    def font(name, size):
+        return ImageFont.truetype(os.path.join(fdir, name), size)
+    def greedy(draw, text, fnt, width):
+        # « KAME » reste collé au nom de l'outil qui suit (KAME Score, KAME ID…)
+        words, lines, cur = [w.replace('\u00a0', ' ') for w in re.sub(r'KAME (?=[A-Z])', 'KAME\u00a0', text).split(' ') if w], [], ''
+        for w in words:
+            test = (cur + ' ' + w).strip()
+            if draw.textlength(test, font=fnt) <= width:
+                cur = test
+            else:
+                lines.append(cur); cur = w
+        lines.append(cur)
+        return lines
+    def wrap(draw, text, fnt, width):
+        # Lignes équilibrées : pas de mot seul sur la dernière ligne
+        lines = greedy(draw, text, fnt, width)
+        if len(lines) < 2:
+            return lines
+        lo, hi = width * 0.45, width
+        while hi - lo > 4:
+            mid = (lo + hi) / 2
+            if len(greedy(draw, text, fnt, mid)) > len(lines): lo = mid
+            else: hi = mid
+        return greedy(draw, text, fnt, hi)
+    os.makedirs(os.path.join(DIST, 'assets', 'img', 'og'), exist_ok=True)
+    for fname, (title, sub) in OG_CARDS.items():
+        for li, lang in enumerate(('fr', 'en')):
+            im = base.copy(); d = ImageDraw.Draw(im)
+            # Logo : symbole sur un carré blanc arrondi, puis le nom
+            badge = Image.new('RGBA', (92, 92), (0, 0, 0, 0)); bd = ImageDraw.Draw(badge)
+            bd.rounded_rectangle((0, 0, 91, 91), radius=22, fill=(255, 255, 255, 255))
+            s_h = 64; s_w = int(sym.width * s_h / sym.height); sm = sym.resize((s_w, s_h), Image.LANCZOS)
+            badge.alpha_composite(sm, ((92 - s_w) // 2, 14))
+            im.paste(badge, (80, 72), badge)
+            d.text((196, 98), 'KAME GROUP', font=font('cinzel-latin-700-normal.ttf', 36), fill=(255, 255, 255))
+            # Titre (2 lignes au plus, la taille s'adapte)
+            txt = title[li]
+            for size in (70, 64, 58, 52, 46):
+                ft = font('cinzel-latin-600-normal.ttf', size)
+                lines = wrap(d, txt, ft, 1020)
+                if len(lines) <= 2:
+                    break
+            y = 236 if len(lines) == 2 else 270
+            for ln in lines:
+                d.text((80, y), ln, font=ft, fill=(255, 255, 255)); y += int(size * 1.16)
+            fs = font('lato-latin-400-normal.ttf', 30)
+            for ln in wrap(d, sub[li], fs, 1000)[:2]:
+                d.text((80, y + 14), ln, font=fs, fill=(214, 238, 235)); y += 42
+            d.rectangle((80, 540, 160, 543), fill=(232, 169, 58))
+            d.text((80, 556), 'kamegroupe.com', font=font('lato-latin-700-normal.ttf', 26), fill=(232, 169, 58))
+            out = os.path.join(DIST, og_path(fname, lang))
+            im.save(out, 'JPEG', quality=86, optimize=False, progressive=False)
+
+
 def head(title_fr, title_en, desc_fr, fname='index.html', noindex=False, base=None):
     desc_en = desc_fr
     if fname in SEO:
@@ -654,7 +763,8 @@ def head(title_fr, title_en, desc_fr, fname='index.html', noindex=False, base=No
            '<meta property="og:locale" content="{loc}">\n<meta property="og:locale:alternate" content="{loc2}">\n'
            '<meta property="og:url" content="{url}">\n<meta property="og:title" content="{title}">\n'
            '<meta property="og:description" content="{desc}">\n'
-           '<meta property="og:image" content="{site}/assets/img/og-image.jpg">\n'
+           '<meta property="og:image" content="{site}/{ogimg}">\n<meta property="og:image:alt" content="{title}">\n'
+           '<meta name="twitter:image" content="{site}/{ogimg}">\n'
            '<meta property="og:image:width" content="{ogw}">\n<meta property="og:image:height" content="{ogh}">\n'
            '<meta name="twitter:card" content="summary_large_image">\n'
            '<link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32.png">\n'
@@ -664,7 +774,7 @@ def head(title_fr, title_en, desc_fr, fname='index.html', noindex=False, base=No
            '<script src="assets/js/lang.js"></script>\n'
            '</head>\n')
     return tpl.format(lang=lang, fixed=' data-lang-fixed' if MODE != 'bi' else '', extra=extra, title=attr(title), desc=attr(desc),
-                      url=url, site=SITE_URL, ogw=OG_SIZE[0], ogh=OG_SIZE[1],
+                      url=url, site=SITE_URL, ogw=OG_SIZE[0], ogh=OG_SIZE[1], ogimg=og_path(fname, lang),
                       loc='en_US' if lang == 'en' else 'fr_FR', loc2='fr_FR' if lang == 'en' else 'en_US')
 
 
@@ -911,10 +1021,11 @@ class Form:
         return ('<form class="form" name="{name}" method="POST" action="merci.html" data-netlify="true" netlify-honeypot="bot-field" data-form>'
                 '<input type="hidden" name="form-name" value="{name}"><input type="hidden" name="langue" value="{lang}">'
                 '<p class="hp" aria-hidden="true"><label>Ne pas remplir <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>'
-                '{inner}{note}<label class="check"><input type="checkbox" name="consentement" value="oui" required> <span>{consent}</span></label>'
+                '<p class="form-req">{req}</p>{inner}{note}<label class="check"><input type="checkbox" name="consentement" value="oui" required> <span>{consent}</span></label>'
                 '<div><button class="btn btn-primary" type="submit">{submit}</button></div>'
                 '<p class="form-status" role="status" tabindex="-1">{status}</p></form>').format(
             name=self.name, inner=inner, note=n, lang='en' if MODE == 'en' else 'fr',
+            req=T('Les champs marqués <span class="req">*</span> sont obligatoires.', 'Fields marked <span class="req">*</span> are required.'),
             consent=T("J'accepte que KAME GROUP utilise ces informations pour répondre à ma demande, comme l'explique sa "
                       '<a href="confidentialite.html" target="_blank" rel="noopener">politique de confidentialité</a>.',
                       'I agree that KAME GROUP may use this information to respond to my request, as explained in its '
@@ -1008,25 +1119,37 @@ def cta_band(title, lead, buttons):
             % (T(*title), T(*lead), buttons))
 
 
-def index_page():
-    tools_slides = ''
+def tools_switch():
+    # Liste des outils à gauche, détail à droite ; sur téléphone, la liste devient une rangée d'onglets
+    by_key = {t['key']: t for t in TOOL_PAGE}
+    tabs_html, panels = '', ''
     for i, t in enumerate(TOOLS):
-        cta_href = 'entreprise.html#demande' if t['key'] != 'design' else 'contact.html'
-        cta = T('Demander une démonstration', 'Request a demo') if t['key'] != 'design' else T('Parlons de votre plateforme', "Let's talk about your platform")
-        tools_slides += (
-            '<div class="tool-slide" role="group" aria-roledescription="diapositive" %s>'
-            '<div class="slide-bee"><div class="bee-actor">%s</div></div>'
-            '<article class="tool-panel hc" data-hc="20">%s<div class="hc-content">'
-            '<span class="tool-icon">%s</span><p class="tool-kind">%s</p><h3 class="tool-name">%s</h3>'
-            '<p class="tool-desc">%s</p><p class="tool-cta"><a class="btn btn-outline btn-sm" href="%s">%s</a></p></div></article></div>'
-            % (bi_attr('aria-label', '%d sur %d : %s' % (i + 1, len(TOOLS), t['name']), '%d of %d: %s' % (i + 1, len(TOOLS), t['name'])),
-               presenter_bee(t['key'], t['extra'], t['antennae']), hc_shape(), icon(t['key'], 30), T(*t['kind']), t['name'], T(*t['desc']),
-               cta_href, cta))
-    minis = ''.join(
-        '<button class="tool-mini hc" data-hc="12" type="button">%s<div class="hc-content"><span class="tool-icon">%s</span>'
-        '<p class="tool-kind">%s</p><h3 class="tool-name">%s</h3><p class="tool-desc">%s</p></div></button>'
-        % (hc_shape(), icon(t['key'], 24), T(*t['kind']), t['name'], T(*t['desc'])) for t in TOOLS)
+        page_t = by_key.get(t['key'])
+        kind_short = tuple(k.split(' · ', 1)[-1] for k in t['kind'])
+        sel = 'true' if i == 0 else 'false'
+        tabs_html += ('<button class="tsw-tab" role="tab" type="button" id="tool-tab-%s" aria-controls="tool-panel-%s" aria-selected="%s" tabindex="%s">'
+                      '<span class="tsw-ic">%s</span><span class="tsw-txt"><strong>%s</strong><small>%s</small></span></button>'
+                      % (t['key'], t['key'], sel, '0' if i == 0 else '-1', icon(t['key'], 20, 1.9), t['name'], T(*kind_short)))
+        pts = ''
+        if page_t:
+            pts = '<ul class="tsw-points">%s</ul>' % ''.join('<li>%s<span>%s</span></li>' % (icon('check', 18, 2.2), T(*pt)) for pt in page_t['points'][:3])
+        if t['key'] == 'design':
+            actions = ('<a class="btn btn-primary" href="services.html#ux-ui">%s</a><a class="btn btn-outline" href="contact.html">%s</a>'
+                       % (T('Voir nos services', 'See our services'), T('Parlons de votre plateforme', "Let's talk about your platform")))
+        else:
+            actions = (('<a class="btn btn-primary" href="outils.html#%s">%s</a>' % (page_t['anchor'], T('Voir le détail', 'See details')) if page_t else '') +
+                       '<a class="btn btn-outline" href="entreprise.html#demande">%s</a>' % T('Demander une démonstration', 'Request a demo'))
+        status = ('<span class="pill-soon">%s</span>' % T(*page_t['status'])) if page_t and page_t.get('status') else ''
+        panels += ('<div class="tsw-panel" role="tabpanel" id="tool-panel-%s" aria-labelledby="tool-tab-%s" tabindex="0">'
+                   '<div class="tsw-head"><span class="tsw-big">%s</span><div><p class="tsw-kind">%s</p><h3 class="tsw-name">%s</h3></div>%s</div>'
+                   '<p class="tsw-desc">%s</p>%s<div class="tsw-actions">%s</div></div>'
+                   % (t['key'], t['key'], icon(t['key'], 30), T(*t['kind']), t['name'], status, T(*t['desc']), pts, actions))
+    return ('<div class="tsw" data-tabs><div class="tsw-list" role="tablist" aria-orientation="vertical" %s>'
+            '<span class="tab-ink" aria-hidden="true"></span>%s</div><div class="tsw-panels">%s</div></div>'
+            % (bi_attr('aria-label', 'Nos outils et services', 'Our tools and services'), tabs_html, panels))
 
+
+def index_page():
     main = '''
 <section class="hero" id="accueil">
   <div class="container hero-inner">
@@ -1041,25 +1164,10 @@ def index_page():
 
 %(constat)s
 %(solutions)s
-<section class="section tools" id="outils" data-tools>
+<section class="section tools" id="outils">
   <div class="container">
     %(tools_head)s
-    <div class="tools-toolbar">
-      <p class="tools-counter" aria-live="polite">1 / %(n)d</p>
-      <button class="mode-toggle" type="button" aria-pressed="false">
-        <span class="when-single">%(ic_grid)s %(view_all)s</span><span class="when-grid" hidden>%(ic_single)s %(one_by_one)s</span>
-      </button>
-    </div>
-    <div class="tools-carousel" role="region" aria-roledescription="carrousel" %(car_label)s>
-      <button class="nav-arrow prev" type="button" %(prev_label)s>%(ic_left)s</button>
-      <div class="tools-window"><div class="tools-track">%(slides)s</div></div>
-      <button class="nav-arrow next" type="button" %(next_label)s>%(ic_right)s</button>
-    </div>
-    <div class="tools-grid-wrap" hidden>
-      <div class="grid-bee">%(grid_bee)s</div>
-      <div class="tools-grid">%(minis)s</div>
-    </div>
-    <p class="tools-more" data-reveal><a class="btn btn-outline" href="outils.html">%(more)s %(ic_arrow)s</a></p>
+    %(switch)s
   </div>
 </section>
 
@@ -1075,14 +1183,9 @@ def index_page():
         constat=constat_section(CONSTAT_HOME), solutions=solutions_section(),
         tools_head=section_head(('Nos outils et services', 'Our tools &amp; services'),
                                 ('Des outils pour identifier, vérifier, sécuriser et faire grandir les activités de nos membres. Certains sont encore en construction : chaque lancement sera annoncé.',
-                                 "Tools to identify, verify, secure and grow our members' activities. Some are still under construction: each launch will be announced.")),
-        n=len(TOOLS), ic_grid=icon('grid', 18, 2), ic_single=icon('single', 18, 2),
-        view_all=T('Tout voir', 'View all'), one_by_one=T('Un par un', 'One by one'),
-        car_label=bi_attr('aria-label', 'Nos outils et services', 'Our tools and services'),
-        prev_label=bi_attr('aria-label', 'Outil précédent', 'Previous tool'), next_label=bi_attr('aria-label', 'Outil suivant', 'Next tool'),
-        ic_left=icon('left', 26, 2.4), ic_right=icon('right', 26, 2.4), slides=tools_slides,
-        grid_bee=presenter_bee('grid', cls='bee-mini'), minis=minis,
-        more=T('Voir chaque outil en détail', 'See each tool in detail'), ic_arrow=icon('arrow', 18, 2),
+                                 "Tools to identify, verify, secure and grow our members' activities. Some are still under construction: each launch will be announced."),
+                                ('Ce que nous proposons', 'What we offer')),
+        switch=tools_switch(),
         band=cta_band(('Prêt à grandir avec KAME GROUP ?', 'Ready to grow with KAME GROUP?'),
                       ('Rejoignez la communauté, ou demandez une démonstration pour votre entreprise.', 'Join the community, or request a demo for your business.'),
                       '<a class="btn btn-light" href="#solutions" data-guest>%s</a><a class="btn btn-honey" href="entreprise.html#demande">%s</a>'
@@ -1155,11 +1258,11 @@ def other_profiles(current):
         '<a class="btn btn-outline btn-sm" href="%s">%s</a>' % (p['page'], T(*p['name'])) for p in PROFILES if p['page'] != current))
 
 
-def form_section(form_html, title=('Faire ma demande', 'Send my request'), lead=None):
+def form_section(form_html, title=('Faire ma demande', 'Send my request'), lead=None, eyebrow=('Devenir membre', 'Become a member')):
     return ('<section class="section bg-tint" id="demande"><div class="container"><div class="two-col">'
             '<div data-reveal><p class="eyebrow">%s</p><h2 class="title h2">%s</h2><span class="bar" aria-hidden="true" style="margin:18px 0"></span><p class="lead">%s</p></div>'
             '<div class="form-card" data-reveal data-delay="1">%s</div></div></div></section>'
-            % (T('Devenir membre', 'Become a member'), T(*title), T(*(lead or ("Remplissez ce formulaire : notre équipe vérifie chaque demande et vous recontacte rapidement.",
+            % (T(*eyebrow), T(*title), T(*(lead or ("Remplissez ce formulaire : notre équipe vérifie chaque demande et vous recontacte rapidement.",
                                                                                    'Fill in this form: our team reviews every request and will get back to you soon.'))), form_html))
 
 
@@ -1493,7 +1596,7 @@ def build_other_pages():
                  ('paiements', 'Plateformes de paiement et outils numériques', 'Payment platforms and digital tools'), ('ethique', 'Éthique et bonnes pratiques au travail', 'Ethics and good workplace practices')],
                 typ='checkbox') +
         f.area('message', 'Un message (facultatif)', 'A message (optional)'),
-        submit=('Être informé(e) du lancement', 'Keep me informed'))
+        submit=('M’informer du lancement', 'Keep me informed'))
     hero = page_hero(T('Formations', 'Training'), T('Talent', 'Talent'), T('Former les talents de demain', "Training tomorrow's talent"),
                      T('Des formations pour aider les entreprises membres à former leurs employés aux outils et aux pratiques dont elles ont besoin au quotidien.',
                        'Training to help member businesses prepare their employees for the tools and practices they need every day.'),
@@ -1514,8 +1617,9 @@ def build_other_pages():
                 ])) +
             note_section('<p class="notice">%s</p>' % T("<strong>Pour qui ?</strong> Les équipes des entreprises membres. Nos formations ne remplacent pas un cursus spécialisé (cybersécurité, analyse de données…) : elles apprennent à vos équipes à utiliser nos outils dans leur travail.",
                                                        '<strong>Who is it for?</strong> The teams of member businesses. Our training does not replace a specialist course (cybersecurity, data analysis…): it teaches your teams to use our tools in their work.')) +
-            form_section(form, ('Être informé(e) du lancement', 'Be told when we launch'),
-                         ('Laissez-nous vos coordonnées : nous vous préviendrons dès l\'ouverture des premières formations.', 'Leave us your details: we will let you know as soon as the first sessions open.')))
+            form_section(form, ('M’informer du lancement', 'Be told when we launch'),
+                         ('Laissez-nous vos coordonnées : nous vous préviendrons dès l\'ouverture des premières formations.', 'Leave us your details: we will let you know as soon as the first sessions open.'),
+                         eyebrow=('Formations', 'Training')))
     page('formations.html', 'Formations | KAME GROUP', 'Training | KAME GROUP', 'Formations KAME GROUP pour les équipes des entreprises membres (projet à venir).', main)
 
 
@@ -1704,7 +1808,7 @@ def build_service_pages():
               ('organisation', 'Organisation et processus', 'Organisation and processes'), ('conformite', 'Conformité et réformes', 'Compliance and reforms'),
               ('donnees', 'Données et analyse', 'Data and analysis'), ('partenariat', 'Partenariats', 'Partnerships')], req=True) +
         f.area('message', 'Décrivez votre projet (facultatif)', 'Describe your project (optional)'),
-        submit=('Être mis en relation avec un expert', 'Be connected with an expert'))
+        submit=('Contacter un expert', 'Contact an expert'))
     hero = page_hero(T('Nos experts', 'Our experts'), T('Outils & services', 'Tools & services'),
                      T('Des experts pour lire vos résultats', 'Experts to read your results'),
                      T('Une fois vos outils KAME en place, nos experts vous aident à comprendre vos résultats, à choisir ce dont vous avez besoin et à décider de la suite. Ce sont des professionnels de notre réseau de partenaires.',
@@ -1717,7 +1821,8 @@ def build_service_pages():
             '<section class="section bg-soft"><div class="container">%s%s</div></section>' % (
                 section_head(('Ce que nos experts peuvent faire', 'What our experts can do')), svc_cards(areas)) +
             form_section(form, ('Demander une mise en relation', 'Request an introduction'),
-                         ('Laissez vos coordonnées et votre besoin : un expert vous contacte.', 'Leave your details and your need: an expert will contact you.')))
+                         ('Laissez vos coordonnées et votre besoin : un expert vous contacte.', 'Leave your details and your need: an expert will contact you.'),
+                         eyebrow=('Nos experts', 'Our experts')))
     page('experts.html', 'Nos experts | KAME GROUP', 'Our experts | KAME GROUP',
          "Nos experts KAME GROUP : plan d'investissement, plan budgétaire, organisation, conformité, données et partenariats.", main)
 
@@ -1765,13 +1870,13 @@ def build_more_pages():
         ('entreprises', 'business', ('Entreprises', 'Businesses'), timeline(ent)),
         ('partenaires', 'partner', ('Partenaires', 'Partners'), timeline(par)),
     ])
-    payflow = ('<div class="payflow" data-reveal>'
+    payflow = ('<div class="pay-wrap"><div class="payflow" data-reveal>'
                '<div class="pf-node"><span class="pf-ic">%s</span><strong>%s</strong><small>%s</small></div>'
                '<div class="pf-link" aria-hidden="true"><span></span></div>'
                '<div class="pf-node pf-main"><span class="pf-ic">%s</span><strong>%s</strong><small>%s</small></div>'
                '<div class="pf-link" aria-hidden="true"><span></span></div>'
                '<div class="pf-node"><span class="pf-ic">%s</span><strong>%s</strong><small>%s</small></div></div>'
-               '<div class="pf-kame" data-reveal><img src="assets/img/kame-symbole.png" alt="" width="34" height="44"><p>%s</p></div>'
+               '<div class="pf-kame" data-reveal><img src="assets/img/kame-symbole.png" alt="" width="34" height="44"><p>%s</p></div></div>'
                % (icon('investor', 26), T('Vous', 'You'), T('Investisseur ou client', 'Investor or customer'),
                   icon('shield', 26), T('Prestataire agréé', 'Licensed provider'), T('Banque ou opérateur de paiement', 'Bank or payment operator'),
                   icon('business', 26), T("L'entreprise", 'The business'), T('Qui reçoit les fonds', 'Which receives the funds'),
@@ -1864,7 +1969,8 @@ def build_more_pages():
                   "We are preparing training for our member businesses' teams: KAME tools, digitising documents, digital payments."),
                 T('Découvrir', 'Learn more'), icon('arrow', 16, 2)) +
             form_section(form, ('Candidature spontanée', 'Spontaneous application'),
-                         ('Nous étudions chaque profil et revenons vers les candidats retenus.', 'We review every profile and get back to shortlisted candidates.')))
+                         ('Nous étudions chaque profil et revenons vers les candidats retenus.', 'We review every profile and get back to shortlisted candidates.'),
+                         eyebrow=('Rejoindre l’équipe', 'Join the team')))
     page('talent.html', 'Talent | KAME GROUP', 'Talent | KAME GROUP',
          'Rejoindre KAME GROUP : candidatures spontanées pour les profils techniques, data, juridiques et marketing.', main)
 
@@ -2587,4 +2693,5 @@ if __name__ == '__main__':
     build_auth_pages()
     build_seo_files()
     build_icons_js()
+    build_og_images()
     print('OK', sorted(f for f in os.listdir(DIST) if f.endswith(('.html', '.xml', '.txt'))))
